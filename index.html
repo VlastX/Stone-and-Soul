@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>Stone &amp; Soul — консультации по самопознанию от 444 ₽</title>
+<meta name="description" content="Индивидуальные разборы на основе астрологии, нумерологии и Таро. Помогаю найти ориентиры в вопросах карьеры и отношений. Бережно и конфиденциально, от 444 ₽.">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   ОРИГИНАЛЬНЫЕ СТИЛИ + ИСПРАВЛЕНИЯ
+   ========================================================= */
+:root{--font-sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;--font-display:"Cormorant Garamond",Georgia,serif;--stone-950:#0c0a09;--stone-900:#1c1917;--stone-800:#292524;--stone-400:#a8a29e;--stone-300:#d6d3d1;--stone-200:#e7e5e4;--stone-100:#f5f5f4;--brand-300:#dcbe94;--brand-400:#d0a16b;--brand-500:#bf8448;--brand-600:#a66c39;--brand-700:#85522e;--brand-900:#583623;--slate-900:#0f172a;--slate-800:#1e293b;--slate-500:#64748b;--radius-lg:1.25rem;--radius-md:.75rem;--shadow-card:0 12px 36px -8px rgba(0,0,0,.55);--shadow-glow:0 0 40px -8px rgba(208,161,107,.18);--container-page:1220px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:6rem}body{margin:0;-webkit-font-smoothing:antialiased;background:var(--stone-950);color:var(--stone-100);font-family:var(--font-sans);overflow-x:hidden}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--brand-300);outline-offset:3px}
+::selection{background:var(--brand-500);color:var(--stone-950)}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:var(--stone-950)}::-webkit-scrollbar-thumb{background:var(--brand-700);border-radius:6px;border:2px solid var(--stone-950)}
+
+/* ПРЕЛОАДЕР */
+#preloader{position:fixed;inset:0;z-index:9999;background:var(--stone-950);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;transition:opacity .8s ease,visibility .8s ease}
+#preloader.hidden{opacity:0;visibility:hidden}
+.loader-ring{width:80px;height:80px;border-radius:50%;border:1px solid rgba(255,255,255,.05);position:relative;display:flex;align-items:center;justify-content:center}
+.loader-ring::before{content:"";position:absolute;inset:-1px;border-radius:50%;border:1px solid transparent;border-top-color:var(--brand-300);border-right-color:var(--brand-500);animation:spin 1.5s linear infinite;filter:drop-shadow(0 0 10px rgba(208,161,107,.5))}
+.loader-ring::after{content:"";width:40px;height:40px;background:radial-gradient(circle,var(--brand-300),transparent);border-radius:50%;animation:pulse 2s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{transform:scale(.8);opacity:.5}50%{transform:scale(1.2);opacity:1}}
+.loader-text{font:700 1.5rem var(--font-display);color:var(--brand-300);letter-spacing:.1em;animation:textPulse 2s ease-in-out infinite}
+@keyframes textPulse{0%,100%{opacity:.5}50%{opacity:1}}
+
+#scroll-progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--brand-300),var(--brand-600));z-index:100;transition:width .1s linear;box-shadow:0 0 12px rgba(208,161,107,.6)}
+
+/* КУРСОР */
+@media(hover:hover) and (pointer:fine){
+  body,a,button,.vb-srvc-card,.vb-bra__stone-card{cursor:none!important}
+  input,textarea,select{cursor:auto!important}
+  .cursor-dot,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:9998;border-radius:50%;transform:translate(-50%,-50%);will-change:transform}
+  .cursor-dot{width:6px;height:6px;background:var(--brand-300);box-shadow:0 0 12px rgba(220,190,148,.8)}
+  .cursor-ring{width:34px;height:34px;border:1px solid rgba(220,190,148,.4);transition:width .25s ease,height .25s ease,border-color .25s ease,background .25s ease}
+  body.cursor-hover .cursor-ring{width:60px;height:60px;border-color:rgba(220,190,148,.9);background:rgba(220,190,148,.06)}
+}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ШАПКА, HERO, СЕКЦИИ */
+.vb-hdr,.vb-hdr *,.vb-burger,.vb-burger *,.vb-hero,.vb-hero *,.vb-sitn,.vb-sitn *,.vb-srvc,.vb-srvc *,.vb-meth,.vb-meth *,.vb-prcs,.vb-prcs *,.vb-case,.vb-case *,.vb-cta,.vb-cta *,.vb-bra,.vb-bra *,.vb-q8v,.vb-q8v *,.vb-k7f,.vb-k7f *,.vb-ftr,.vb-ftr *,.vb-mdl,.vb-mdl *{box-sizing:border-box}
+.vb-hdr{position:sticky;top:0;z-index:50;background:rgba(12,10,9,.97);border-bottom:1px solid var(--line,rgba(255,255,255,.1));font-family:var(--font-sans)}
+.vb-hdr__topbar{display:none}@media(min-width:1024px){.vb-hdr__topbar{display:block;font-size:.75rem;background:rgba(0,0,0,.25);border-bottom:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.6)}}
+.vb-hdr__topbar-inner,.vb-hdr__main{max-width:var(--container-page);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.5rem 1rem}
+.vb-hdr__main{height:4.5rem}@media(min-width:1024px){.vb-hdr__main{height:5rem;padding:0 2rem}}
+.vb-hdr__logo{display:flex;align-items:center;gap:.75rem;min-width:0;text-decoration:none}
+.vb-hdr__logo-img{height:2.5rem;width:auto;max-width:4rem;border-radius:.6rem;object-fit:contain}
+.vb-hdr__brand{display:flex;flex-direction:column;gap:.25rem}
+.vb-hdr__brand-name{font:700 1.25rem/1 var(--font-display);color:#fff}
+.vb-hdr__brand-sub{font-size:.75rem;color:var(--stone-400)}
+.vb-hdr__nav{display:none;align-items:center;gap:1.2rem;font-size:.85rem;color:var(--stone-300)}@media(min-width:1100px){.vb-hdr__nav{display:flex}}
+.vb-hdr__nav a,.vb-hdr__phone{text-decoration:none;color:inherit}.vb-hdr__nav a:hover,.vb-hdr__phone:hover{color:#fff}
+.vb-hdr__actions{display:flex;align-items:center;gap:.8rem}
+.vb-hdr__phone{font-size:.9rem;font-weight:600;white-space:nowrap}
+.vb-hdr__cta,.vb-burger__link--accent{background:var(--brand-600);border-radius:.5rem;padding:.65rem 1rem;color:#fff;text-decoration:none;font-weight:600}
+.vb-hdr__cta{display:none}@media(min-width:1024px){.vb-hdr__cta{display:inline-flex}}
+.vb-hdr__burger{display:flex;flex-direction:column;gap:5px;width:42px;height:42px;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.15);border-radius:.5rem;background:transparent;cursor:pointer;order:3}@media(min-width:1024px){.vb-hdr__burger{display:none}}
+.vb-hdr__burger-bar{width:20px;height:2px;background:#fff}
+.vb-burger{position:fixed;top:4.5rem;left:0;right:0;bottom:0;z-index:45;display:flex;flex-direction:column;gap:.25rem;overflow:auto;padding:1rem;background:var(--stone-950);border-top:1px solid rgba(255,255,255,.08)}
+.vb-burger[hidden]{display:none!important}
+.vb-burger__link{padding:.8rem 1rem;color:var(--stone-100);text-decoration:none;border-radius:.6rem}
+.vb-burger__link:hover{background:rgba(255,255,255,.06)}
+.vb-burger__note{padding:0 1rem;color:var(--stone-400);font-size:.85rem}
+
+.vb-hero{position:relative;display:flex;min-height:82vh;min-height:82svh;align-items:center;overflow:hidden;padding:5rem 0;background:#000}
+.vb-hero__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vb-hero__veil{position:absolute;inset:0;pointer-events:none}
+.vb-hero__veil--side{background:linear-gradient(90deg,rgba(0,0,0,.86),rgba(0,0,0,.58) 58%,rgba(0,0,0,.2))}
+.vb-hero__veil--bottom{background:linear-gradient(0deg,var(--stone-950),transparent 50%)}
+.vb-hero__inner{position:relative;width:100%;max-width:var(--container-page);margin:auto;padding:0 1.25rem}
+.vb-hero__content{max-width:48rem}
+.vb-hero__title,.vb-sitn__title,.vb-srvc__title,.vb-meth__title,.vb-prcs__title,.vb-case__title,.vb-cta__title,.vb-bra__title,.vb-q8v__title{font-family:var(--font-display);font-weight:500;line-height:1.15;color:var(--stone-100)}
+.vb-hero__title{font-size:clamp(2.4rem,5vw,4rem);margin:0 0 1.25rem;background:linear-gradient(180deg,#fff 0%,var(--stone-200) 55%,var(--brand-300) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.vb-hero__nowrap{background:linear-gradient(135deg,var(--brand-300),var(--brand-600));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.vb-hero__lead{display:flex;flex-direction:column;gap:.75rem;max-width:44rem;margin-bottom:1.75rem;color:var(--stone-200);font-size:1.05rem;line-height:1.7}
+.vb-hero__lead p{margin:0}.vb-hero__lead-sub{color:var(--stone-300)}
+.vb-hero__btn,.vb-srvc__btn,.vb-cta__btn,.vb-stky__btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:.6rem;background:var(--brand-400);padding:.9rem 1.4rem;color:var(--stone-950);font-weight:700;text-decoration:none;cursor:pointer;transition:transform .2s}
+.vb-hero__btn:hover,.vb-srvc__btn:hover,.vb-cta__btn:hover,.vb-stky__btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px -5px rgba(208,161,107,.4)}
+.vb-hero__facts{display:flex;flex-wrap:wrap;gap:1.5rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,.13);color:var(--stone-300)}
+.vb-hero__fact-value{color:var(--brand-300)}
+
+.vb-sitn,.vb-srvc,.vb-meth,.vb-prcs,.vb-case,.vb-cta,.vb-bra,.vb-q8v,.vb-k7f{padding:4.5rem 0}
+.vb-sitn__inner,.vb-srvc__inner,.vb-meth__inner,.vb-prcs__inner,.vb-case__inner,.vb-cta__inner,.vb-bra__inner,.vb-q8v__inner,.vb-k7f__inner,.vb-ftr__inner{max-width:var(--container-page);margin:auto;padding:0 1rem}
+.vb-sitn__title,.vb-srvc__title,.vb-meth__title,.vb-prcs__title,.vb-case__title,.vb-cta__title,.vb-bra__title,.vb-q8v__title{font-size:clamp(1.9rem,3.8vw,2.8rem);margin:0}
+.vb-sitn__intro,.vb-srvc__intro,.vb-prcs__intro,.vb-case__intro,.vb-q8v__intro{max-width:48rem;color:var(--stone-300);line-height:1.7}
+.vb-sitn__grid,.vb-case__grid,.vb-prcs__grid,.vb-q8v__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:2rem}
+
+.vb-sitn-card,.vb-case-card,.vb-prcs-card,.vb-q8v-card,.vb-srvc-card,.vb-meth-card,.vb-cta-card,.vb-bra__stone-card,.vb-bra__cat-card{padding:1.4rem;border-radius:var(--radius-lg);background:rgba(28,25,23,.84);border:1px solid rgba(255,255,255,.09);box-shadow:var(--shadow-card);transition:transform .3s,border-color .3s}
+.vb-sitn-card:hover,.vb-case-card:hover,.vb-srvc-card:hover{border-color:rgba(208,161,107,.5);transform:translateY(-2px)}
+.vb-sitn-card__head{display:flex;justify-content:space-between;color:var(--brand-300);padding-bottom:.8rem;border-bottom:1px solid var(--line)}
+.vb-sitn-card__title,.vb-case-card__title{font:600 1.35rem/1.3 var(--font-display);color:var(--stone-100)}
+.vb-sitn-card__text,.vb-case-card__text,.vb-prcs-card__text{color:var(--stone-300);line-height:1.65}
+
+.vb-srvc{background:var(--stone-900)}
+.vb-srvc__tabs,.vb-bra__tabs,.vb-bra__filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0}
+.vb-srvc__tab,.vb-bra__tab,.vb-bra__filter,.vb-bra__mode-btn{padding:.65rem 1rem;border:1px solid rgba(255,255,255,.14);border-radius:.65rem;background:transparent;color:var(--stone-200);cursor:pointer;transition:all .2s}
+.vb-srvc__tab:hover,.vb-bra__tab:hover,.vb-bra__filter:hover{border-color:var(--brand-400)}
+.vb-srvc__tab[data-active=true],.vb-bra__tab[aria-selected=true],.vb-bra__filter.active{background:var(--brand-400);color:var(--stone-950);border-color:transparent}
+.vb-srvc__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.vb-srvc-card{display:flex;flex-direction:column;justify-content:space-between;text-decoration:none}
+.vb-srvc-card__cat{font-size:.75rem;text-transform:uppercase;color:var(--stone-400)}
+.vb-srvc-card__title{font:500 1.45rem/1.3 var(--font-display);color:#fff;margin:.5rem 0}
+.vb-srvc-card__text{color:var(--stone-300)}
+.vb-srvc-card__foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:1rem;margin-top:1rem}
+.vb-srvc-card__price{font-weight:700;color:var(--brand-300)}
+.vb-srvc__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+
+.vb-meth__grid,.vb-cta__grid{display:grid;grid-template-columns:7fr 5fr;gap:2rem;align-items:center}
+.vb-meth__col-left{display:flex;flex-direction:column;gap:1.3rem}
+.vb-meth-card__title{font:600 1.3rem var(--font-display)}
+.vb-meth-card__list{list-style:none;padding:0;display:grid;gap:1rem}
+.vb-meth-card__item{display:flex;gap:.8rem;align-items:flex-start}
+.vb-meth-card__text{color:var(--stone-300)}
+.vb-meth-card-media{margin:0;overflow:hidden;border-radius:var(--radius-lg)}
+.vb-meth-card-media__img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+
+.vb-prcs__grid{margin-top:2rem}
+.vb-prcs-card__label{color:var(--brand-300)}
+.vb-prcs__stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.vb-prcs-stat{padding:1.3rem;border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--stone-900)}
+.vb-prcs-stat__value{display:block;font-size:1.7rem;color:var(--brand-300);font-weight:700}
+.vb-prcs-stat__label{color:var(--stone-300)}
+.vb-prcs__note{display:flex;gap:1rem;margin-top:1.5rem;padding:1.2rem;border:1px solid var(--line);border-radius:var(--radius-lg)}
+
+.vb-cta{background:var(--brand-900)}
+.vb-cta-card__text{color:var(--stone-200)}
+.vb-cta-card__btn{display:inline-flex;padding:.75rem 1rem;border:1px solid var(--line);border-radius:.6rem;color:#fff;text-decoration:none}
+
+/* БРАСЛЕТЫ */
+.vb-bra__intro{color:var(--stone-300)}
+.vb-bra__help{margin:1rem 0;padding:1rem;border:1px solid rgba(208,161,107,.25);border-radius:.8rem;background:rgba(208,161,107,.05)}
+.vb-bra__help summary{cursor:pointer;color:var(--brand-300);font-weight:700}
+.vb-bra__help-list{line-height:1.8;color:var(--stone-300)}
+.vb-bra__mode{display:flex;gap:.6rem;margin:1rem 0}
+.vb-bra__mode-btn.active{border-color:var(--brand-400);color:var(--brand-300);background:rgba(208,161,107,.12)}
+.vb-bra__field{display:grid;gap:.45rem;margin:1rem 0}
+.vb-bra__label{font-weight:600}
+.vb-bra__input{max-width:14rem;padding:.7rem;border-radius:.6rem;border:1px solid var(--line);background:var(--stone-900);color:#fff}
+.vb-bra__hint{color:var(--stone-400);font-size:.85rem}
+.vb-bra__stones-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.vb-bra__stone-card{text-align:center;padding:1rem}
+.vb-bra__stone-img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:.7rem;background:var(--stone-800)}
+.vb-bra__stone-name{font-weight:700;margin-top:.6rem}
+.vb-bra__stone-price{color:var(--brand-300)}
+.vb-bra__stone-prop{min-height:3em;color:var(--stone-400);font-size:.8rem}
+.vb-bra__stone-btn,.vb-bra__order-btn{width:100%;padding:.75rem;border:0;border-radius:.6rem;background:var(--brand-600);color:white;font-weight:700;cursor:pointer}
+.vb-bra__stone-btn:disabled,.vb-bra__order-btn:disabled{opacity:.5;cursor:not-allowed}
+.vb-bra__section-title{font:500 1.5rem var(--font-display);margin:1.5rem 0 .8rem}
+.vb-bra__selected,.vb-bra__viz,.vb-bra__price{padding:1rem;border-radius:.9rem;background:var(--stone-900);border:1px solid var(--line);margin:1rem 0}
+.vb-bra__sel-item{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.6rem;border-bottom:1px solid var(--line)}
+.vb-bra__sel-info{display:flex;align-items:center;gap:.6rem}
+.vb-bra__sel-bead,.vb-bra__viz-bead,.vb-bra__tmpl-bead{display:inline-block;width:1.5rem;height:1.5rem;border-radius:50%;border:1px solid rgba(255,255,255,.3)}
+.vb-bra__sel-actions{display:flex;gap:.35rem}
+.vb-bra__sel-btn{min-width:2.3rem;min-height:2.3rem;border:1px solid var(--line);border-radius:.5rem;background:#292524;color:#fff;cursor:pointer}
+.vb-bra__viz-row,.vb-bra__tmpl-stones{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem}
+.vb-bra__viz-label{text-align:center;color:var(--stone-300);margin-bottom:.6rem}
+.vb-bra__price-row{display:flex;justify-content:space-between;padding:.5rem;border-bottom:1px solid var(--line)}
+.vb-bra__price-row--total{font-weight:700;color:var(--brand-300);border:0}
+.vb-bra__templates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin:1rem 0}
+.vb-bra__templates.hidden,.vb-bra__panel.hidden,.vb-bra__overlay.hidden,.vb-bra__article.hidden,.vb-k7f .hidden{display:none!important}
+.vb-bra__tmpl{padding:1rem;background:var(--stone-900);border:1px solid var(--line);border-radius:.8rem;cursor:pointer}
+.vb-bra__tmpl.active{border-color:var(--brand-400)}
+.vb-bra__tmpl-name{font-weight:700}
+.vb-bra__tmpl-desc,.vb-bra__tmpl-price{font-size:.85rem;color:var(--stone-300)}
+.vb-bra__catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.vb-bra__cat-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:.6rem}
+.vb-bra__cat-name{font:500 1.35rem var(--font-display)}
+.vb-bra__cat-props{color:var(--stone-300)}
+.vb-bra__cat-link{color:var(--brand-300);background:none;border:none;padding:0;cursor:pointer}
+
+/* --- МОДАЛКА ОФОРМЛЕНИЯ БРАСЛЕТА --- */
+.vb-bra__overlay,.vb-bra__article{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;padding:1rem}
+.vb-bra__overlay-backdrop,.vb-bra__article-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.8);backdrop-filter:blur(4px)}
+.vb-bra__overlay-panel,.vb-bra__article-panel{position:relative;max-width:34rem;width:100%;max-height:90vh;overflow:auto;padding:1.5rem;border-radius:1rem;background:var(--stone-900);color:var(--stone-100);border:1px solid var(--brand-600);box-shadow:0 30px 60px -15px rgba(0,0,0,.9);}
+.vb-bra__overlay-close,.vb-bra__article-close{position:absolute;right:1rem;top:.6rem;border:0;background:none;font-size:1.7rem;cursor:pointer;color:var(--stone-400);transition:color .2s;}
+.vb-bra__overlay-close:hover,.vb-bra__article-close:hover{color:#fff}
+.vb-bra__overlay-title{font:600 1.5rem var(--font-display);color:var(--brand-300);margin-bottom:1rem}
+.vb-bra__order-summary p{margin:.3rem 0;font-size:.95rem;color:var(--stone-200)}
+.vb-bra__order-field{display:grid;gap:.35rem;margin:.8rem 0}
+.vb-bra__order-label{font-weight:600;font-size:.9rem;color:var(--stone-300)}
+.vb-bra__order-input{width:100%;padding:.7rem;border:1px solid var(--stone-800);border-radius:.5rem;background:var(--stone-950);color:#fff;transition:border-color .2s;}
+.vb-bra__order-input:focus{outline:none;border-color:var(--brand-400)}
+.vb-bra__order-submit{width:100%;padding:.85rem;border:0;border-radius:.6rem;background:var(--brand-600);color:#fff;font-weight:700;cursor:pointer;margin-top:.5rem;transition:background .2s;}
+.vb-bra__order-submit:hover{background:var(--brand-500)}
+.vb-bra__order-hint{color:var(--brand-300);font-size:.85rem;margin-top:.5rem}
+.vb-bra__order-actions{display:flex;gap:.5rem;margin-top:.7rem}
+.vb-bra__order-ghost{flex:1;padding:.65rem;border:1px solid var(--stone-800);border-radius:.5rem;background:transparent;color:#fff;cursor:pointer;transition:background .2s;}
+.vb-bra__order-ghost:hover{background:rgba(255,255,255,.05)}
+.vb-bra__article-img{width:100%;max-height:16rem;object-fit:cover;border-radius:.6rem;margin-bottom:1rem}
+.vb-bra__article-title{font:600 1.5rem var(--font-display);color:var(--brand-300);margin-bottom:.5rem}
+.vb-bra__article-text{white-space:pre-line;line-height:1.6;color:var(--stone-300)}
+
+/* ОТЗЫВЫ */
+.vb-q8v{background:var(--stone-900)}
+.vb-q8v-card__stars{color:var(--brand-300)}
+.vb-q8v-card__text{color:var(--stone-200)}
+.vb-q8v-card__foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:.7rem;margin-top:1rem}
+.vb-q8v__empty{padding:1.2rem;border:1px dashed var(--line);text-align:center;color:var(--stone-400)}
+.vb-q8v__empty.hidden,.vb-q8v__success.hidden{display:none}
+.vb-q8v__form-card{margin-top:2rem;padding:1.5rem;border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--stone-950)}
+.vb-q8v__form{display:grid;gap:.8rem}
+.vb-q8v__group{display:grid;gap:.35rem}
+.vb-q8v__input,.vb-q8v__select,.vb-q8v__textarea{width:100%;padding:.75rem;border:1px solid var(--line);border-radius:.6rem;background:#100e0d;color:#fff}
+.vb-q8v__textarea{min-height:8rem}
+.vb-q8v__form .t-submit{padding:.85rem;border:0;border-radius:.6rem;background:var(--brand-400);font-weight:700;cursor:pointer}
+
+/* АДМИНКА */
+.vb-k7f{background:#151210}
+.vb-k7f__intro,.vb-k7f__note{color:var(--stone-400)}
+.vb-k7f__gate,.vb-k7f__block{padding:1.25rem;margin:1rem 0;border:1px solid var(--line);border-radius:var(--radius-lg);background:rgba(28,25,23,.85)}
+.vb-k7f__gate{max-width:28rem}
+.vb-k7f__login,.vb-k7f__form{display:grid;gap:.8rem}
+.vb-k7f__field{display:grid;gap:.35rem}
+.vb-k7f__input,.vb-k7f__select,.vb-k7f__textarea{width:100%;padding:.7rem;border:1px solid var(--line);border-radius:.55rem;background:#100e0d;color:#fff}
+.vb-k7f__color{min-height:2.5rem;width:100%;padding:.3rem;background:#100e0d;border:1px solid var(--line);border-radius:.55rem}
+.vb-k7f__tabs{display:flex;flex-wrap:wrap;gap:.5rem}
+.vb-k7f__tab,.vb-k7f__btn,.vb-k7f__exit{padding:.65rem .9rem;border:1px solid var(--line);border-radius:.55rem;background:var(--stone-800);color:#fff;cursor:pointer}
+.vb-k7f__tab[aria-selected=true],.vb-k7f__btn{background:var(--brand-600)}
+.vb-k7f__saved{color:#86efac;min-height:1.2rem}
+.vb-k7f__grid-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.vb-k7f__span-full{grid-column:1/-1}
+.vb-k7f__tablewrap{overflow:auto}
+.vb-k7f__table{width:100%;min-width:600px;border-collapse:collapse}
+.vb-k7f__table th,.vb-k7f__table td{padding:.55rem;border-bottom:1px solid var(--line);text-align:left}
+.vb-k7f__tin{max-width:7rem;width:100%;padding:.45rem;background:#100e0d;color:#fff;border:1px solid var(--line);border-radius:.4rem}
+.vb-k7f__row{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}
+.vb-k7f__row input{flex:1;min-width:10rem}
+.vb-k7f__del,.vb-k7f__copy{padding:.45rem .7rem;border-radius:.45rem;cursor:pointer}
+.vb-k7f__del{background:#642929;color:#fff;border:0}
+.vb-k7f__copy{background:transparent;color:#fff;border:1px solid var(--line)}
+.vb-k7f__preview{width:4rem;height:4rem;object-fit:cover}
+.vb-k7f__preview.hidden{display:none}
+.vb-k7f__err{color:#f87171}
+.vb-k7f__err.hidden{display:none}
+.vb-k7f__list{display:grid;gap:.6rem}
+.vb-k7f__item{display:flex;justify-content:space-between;gap:1rem;padding:.7rem;border:1px solid var(--line);border-radius:.6rem}
+.vb-k7f__item-meta{color:var(--stone-400)}
+.vb-k7f__empty{color:var(--stone-400)}
+.vb-k7f__exit{margin-top:1rem}
+
+/* ПОДВАЛ */
+.vb-ftr{background:var(--stone-950);color:rgba(255,255,255,.75)}
+.vb-ftr__inner{padding:3.5rem 1rem}
+.vb-ftr__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.vb-ftr__logo,.vb-ftr__list a,.vb-ftr__legal a{color:inherit;text-decoration:none}
+.vb-ftr__logo{display:flex;gap:.6rem;align-items:center}
+.vb-ftr__logo-mark{display:grid;place-items:center;width:2.5rem;height:2.5rem;background:var(--brand-600);border-radius:.6rem}
+.vb-ftr__logo-name{font:700 1.2rem var(--font-display);color:#fff}
+.vb-ftr__list{list-style:none;padding:0;display:grid;gap:.5rem}
+.vb-ftr__title{color:#fff}
+.vb-ftr__bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.8rem;align-items:center;}
+.vb-ftr__legal{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;}
+.vb-stky{position:fixed;z-index:40;bottom:0;left:0;right:0;padding:.7rem;display:none}@media(max-width:1023px){html[data-sticky-cta=on] .vb-stky{display:block}}
+.vb-stky__btn{display:block;text-align:center;pointer-events:auto}
+
+/* МОДАЛКА ЗАПИСИ */
+.vb-mdl{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:1rem}
+.vb-mdl.hidden{display:none!important}
+.vb-mdl__backdrop{position:absolute;inset:0;background:rgba(0,0,0,.75);backdrop-filter:blur(4px)}
+.vb-mdl__panel{position:relative;width:100%;max-width:30rem;max-height:90vh;overflow:auto;padding:1.5rem;border-radius:1rem;background:var(--stone-900);color:#fff;border:1px solid var(--brand-600)}
+.vb-mdl__close{position:absolute;right:1rem;top:.6rem;border:0;background:none;font-size:1.7rem;cursor:pointer;color:#fff}
+.vb-mdl__title{font-weight:700;font-size:1.25rem;color:var(--brand-300);margin-bottom:.5rem}
+.vb-mdl__sub,.vb-mdl__legal{color:var(--stone-400);font-size:.88rem}
+.vb-mdl__form{display:grid;gap:.8rem;margin-top:.8rem}
+.vb-mdl__field{display:grid;gap:.3rem}
+.vb-mdl__input,.vb-mdl__select{padding:.7rem;border:1px solid var(--stone-800);border-radius:.55rem;background:var(--stone-950);color:#fff;width:100%}
+.vb-mdl__submit{padding:.8rem;border:0;border-radius:.55rem;background:var(--brand-600);color:white;font-weight:700;cursor:pointer;width:100%}
+.vb-mdl__channels{display:grid;gap:.5rem;margin-top:1rem}
+.vb-mdl__channel{padding:.8rem;border:1px solid var(--brand-600);border-radius:.55rem;background:var(--stone-800);color:#fff;text-align:center;cursor:pointer;transition:background .2s}
+.vb-mdl__channel:hover{background:var(--brand-700)}
+.vb-mdl__summary{padding:.8rem;background:rgba(0,0,0,.3);border-radius:.5rem;margin-bottom:1rem;font-size:.9rem}
+.vb-mdl__ghost{padding:.6rem;border:1px solid var(--stone-800);border-radius:.5rem;background:transparent;color:#fff;cursor:pointer}
+.vb-mdl__hint{color:var(--brand-300);font-size:.85rem;margin-top:.5rem}
+.hidden{display:none!important}
+
+/* Кнопка админа */
+#admin-toggle { opacity: 0.3; transition: opacity 0.3s; cursor: pointer; font-size: 1.1rem; }
+#admin-toggle:hover { opacity: 1; }
+
+/* Палитра цветов для камней */
+.color-swatches { display: flex; gap: 0.5rem; margin-top: 0.5rem; flex-wrap: wrap; }
+.swatch { width: 30px; height: 30px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; transition: transform 0.2s, border-color 0.2s; }
+.swatch:hover { transform: scale(1.1); border-color: #fff; }
+
+@media(max-width:900px){.vb-srvc__grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vb-bra__stones-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.vb-bra__templates{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.vb-hdr__actions .vb-hdr__phone{display:none}.vb-sitn,.vb-srvc,.vb-meth,.vb-prcs,.vb-case,.vb-cta,.vb-bra,.vb-q8v,.vb-k7f{padding:3.2rem 0}.vb-sitn__grid,.vb-case__grid,.vb-prcs__grid,.vb-q8v__grid,.vb-srvc__grid,.vb-bra__catalog{grid-template-columns:1fr}.vb-meth__grid,.vb-cta__grid{grid-template-columns:1fr}.vb-prcs__stats{grid-template-columns:1fr}.vb-bra__stones-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vb-k7f__grid-form{grid-template-columns:1fr}.vb-k7f__span-full{grid-column:auto}.vb-ftr__grid{grid-template-columns:1fr}.vb-ftr__bottom{padding-bottom:4rem;flex-direction:column;align-items:flex-start;}.vb-bra__mode{flex-direction:column}.vb-bra__sel-name{max-width:9rem}.vb-srvc__tabs{gap:.4rem}.vb-srvc__tab{font-size:.8rem;padding:.55rem .7rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+</style>
+</head>
+<body>
+
+<!-- ПРЕЛОАДЕР -->
+<div id="preloader">
+  <div class="loader-ring"></div>
+  <div class="loader-text">Stone & Soul</div>
+</div>
+<div id="scroll-progress"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- ШАПКА -->
+<header class="vb-hdr" id="header" aria-label="Шапка сайта">
+  <div class="vb-hdr__topbar"><div class="vb-hdr__topbar-inner"><span>Онлайн-консультации по всему миру</span><span>Экспресс-разборы от 444 ₽</span></div></div>
+  <div class="vb-hdr__main">
+    <button aria-expanded="false" aria-label="Открыть меню" class="vb-hdr__burger" data-burger-open type="button"><span class="vb-hdr__burger-bar"></span><span class="vb-hdr__burger-bar"></span><span class="vb-hdr__burger-bar"></span></button>
+    <a class="vb-hdr__logo" href="#hero"><img alt="Логотип Stone &amp; Soul" class="vb-hdr__logo-img" src="images/logo.webp"><span class="vb-hdr__brand"><span class="vb-hdr__brand-name">Stone &amp; Soul</span><span class="vb-hdr__brand-sub">Самопознание и консультации</span></span></a>
+    <nav class="vb-hdr__nav" aria-label="Основная навигация">
+      <a href="#situations">С чем работаю</a><a href="#services-catalog">Услуги и цены</a><a href="#methodology">Мой подход</a><a href="#bracelets">Браслеты</a><a href="#reviews">Отзывы</a>
+    </nav>
+    <div class="vb-hdr__actions">
+      <a class="vb-hdr__phone" href="https://max.ru/u/f9LHodD0cOLuIhQXI_oUy-p11kFGNRTh3tHfloIimFnzv6cN11f1HpUnDLw" target="_blank" rel="noopener noreferrer">MAX</a>
+      <a class="vb-hdr__phone" href="https://t.me/lapule4kass" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a class="vb-hdr__cta" href="#popup:contact">Записаться на разбор</a>
+    </div>
+  </div>
+  <nav class="vb-burger" id="hdr-burger" aria-label="Разделы сайта" hidden>
+    <a class="vb-burger__link" href="#situations">С чем работаю</a><a class="vb-burger__link" href="#services-catalog">Услуги и цены</a><a class="vb-burger__link" href="#methodology">Мой подход</a><a class="vb-burger__link" href="#process-details">Процесс работы</a><a class="vb-burger__link" href="#cases">Примеры разборов</a><a class="vb-burger__link" href="#bracelets">Браслеты из камней</a><a class="vb-burger__link" href="#reviews">Отзывы</a><a class="vb-burger__link" href="#cta-order">Записаться</a>
+    <a class="vb-burger__link vb-burger__link--accent" href="#popup:contact">Записаться на разбор</a>
+    <p class="vb-burger__note">Контакты: <a href="tel:+79150969445">+7 (915) 096-94-45</a> · Telegram · WhatsApp · MAX</p>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="vb-hero" id="hero" aria-labelledby="hero-title">
+  <video class="vb-hero__video" autoplay loop muted playsinline poster="images/hero-poster.jpg" preload="auto">
+    <source src="video/hero.mp4" type="video/mp4">
+  </video>
+  <div class="vb-hero__veil vb-hero__veil--side"></div>
+  <div class="vb-hero__veil vb-hero__veil--bottom"></div>
+  <div class="vb-hero__particles" id="heroParticles"></div>
+  <div class="vb-hero__inner">
+    <div class="vb-hero__content">
+      <h1 class="vb-hero__title" id="hero-title" data-chars="Разбираю жизненные тупики и помогаю найти ориентиры — от <span class='vb-hero__nowrap'>444 ₽</span>"></h1>
+      <div class="vb-hero__lead">
+        <p>Я соединяю астрологию, нумерологию и Таро, чтобы помочь вам увидеть возможные решения в отношениях, финансах и карьере. Объясняю всё простым языком, не пугаю фатальными прогнозами и бережно сопровождаю разбор.</p>
+        <p class="vb-hero__lead-sub">Если вы обращаетесь впервые, можно начать с одного волнующего вопроса. Вы рассказываете о ситуации, а я подбираю инструменты под ваш запрос и необходимые данные.</p>
+      </div>
+      <div class="vb-hero__action"><a class="vb-hero__btn" href="#popup:contact">Записаться на разбор</a></div>
+      <div class="vb-hero__facts">
+        <div class="vb-hero__fact"><strong class="vb-hero__fact-value">от <span>444 ₽</span></strong><span>— стоимость первого расклада</span></div>
+        <div class="vb-hero__fact"><strong class="vb-hero__fact-value">7 дней</strong><span>— ответы на вопросы в чате</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- С ЧЕМ РАБОТАЮ -->
+<section class="vb-sitn" id="situations" aria-labelledby="sitn-title">
+  <div class="vb-sitn__inner">
+    <div class="vb-sitn__head">
+      <h2 class="vb-sitn__title" id="sitn-title">С какими вопросами ко мне приходят</h2>
+      <p class="vb-sitn__intro">Когда привычные ориентиры перестают работать, бывает сложно принимать решения. Я помогаю навести порядок в мыслях и рассмотреть ситуацию с разных сторон.</p>
+    </div>
+    <div class="vb-sitn__grid">
+      <article class="vb-sitn-card"><div class="vb-sitn-card__head"><span>01</span><span aria-hidden="true">✦</span></div><h3 class="vb-sitn-card__title">Тупик на работе</h3><p class="vb-sitn-card__text">Помогу рассмотреть варианты развития, смены профессии и сильные стороны, на которые можно опереться.</p></article>
+      <article class="vb-sitn-card"><div class="vb-sitn-card__head"><span>02</span><span aria-hidden="true">♡</span></div><h3 class="vb-sitn-card__title">Повторяющиеся сценарии отношений</h3><p class="vb-sitn-card__text">Разберём, почему разговор заходит в тупик и какие темы важно обсудить с близким человеком.</p></article>
+      <article class="vb-sitn-card"><div class="vb-sitn-card__head"><span>03</span><span aria-hidden="true">⌖</span></div><h3 class="vb-sitn-card__title">Потеря внутренних ориентиров</h3><p class="vb-sitn-card__text">Помогу увидеть ваши сильные стороны и возможные точки опоры в период перемен.</p></article>
+      <article class="vb-sitn-card"><div class="vb-sitn-card__head"><span>04</span><span aria-hidden="true">◇</span></div><h3 class="vb-sitn-card__title">Тревога и упадок сил</h3><p class="vb-sitn-card__text">В рамках консультации обсудим нагрузку и доступные способы поддержать себя. Это не заменяет помощь врача или психолога.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="vb-srvc" id="services-catalog" aria-labelledby="srvc-title">
+  <div class="vb-srvc__inner" data-filter>
+    <div class="vb-srvc__head">
+      <h2 class="vb-srvc__title" id="srvc-title">Услуги и цены</h2>
+      <p class="vb-srvc__intro">Выберите направление. Если не уверены, с чего начать, опишите запрос — я помогу сориентироваться. До записи согласуем формат и стоимость.</p>
+    </div>
+    <div class="vb-srvc__tabs" role="group" aria-label="Фильтр услуг">
+      <button class="vb-srvc__tab" data-active="true" data-filter-tab="all" type="button">Все услуги</button>
+      <button class="vb-srvc__tab" data-active="false" data-filter-tab="taro" type="button">Таро</button>
+      <button class="vb-srvc__tab" data-active="false" data-filter-tab="diagnostics" type="button">Диагностика и очищение</button>
+      <button class="vb-srvc__tab" data-active="false" data-filter-tab="numerology" type="button">Нумерология</button>
+      <button class="vb-srvc__tab" data-active="false" data-filter-tab="astrology" type="button">Астрология</button>
+    </div>
+    <div class="vb-srvc__grid" id="services-grid"></div>
+    <div class="vb-srvc__foot">
+      <p class="vb-srvc__foot-text">Формат длительной работы и индивидуальные пакеты обсуждаю отдельно.</p>
+      <a class="vb-srvc__btn" href="#popup:contact">Записаться на разбор</a>
+    </div>
+  </div>
+</section>
+
+<!-- БРАСЛЕТЫ -->
+<section class="vb-bra" id="bracelets" aria-labelledby="bra-title">
+  <div class="vb-bra__inner">
+    <div class="vb-bra__head">
+      <h2 class="vb-bra__title" id="bra-title">Браслеты из натуральных камней</h2>
+      <p class="vb-bra__intro">Соберите браслет самостоятельно: выберите шаблон или добавьте камни по одному. Стоимость пересчитывается автоматически. На мобильном экране кнопки и карточки адаптированы для удобного нажатия.</p>
+      <nav class="vb-bra__tabs" role="tablist" aria-label="Разделы браслетов">
+        <button class="vb-bra__tab" data-bra-tab="constructor" role="tab" aria-selected="true" type="button">Конструктор</button>
+        <button class="vb-bra__tab" data-bra-tab="catalog" role="tab" aria-selected="false" type="button">Каталог камней</button>
+      </nav>
+    </div>
+    <div class="vb-bra__panel" data-bra-panel="constructor" role="tabpanel">
+      <details class="vb-bra__help"><summary>Как пользоваться конструктором</summary><ul class="vb-bra__help-list"><li>Выберите сборку с нуля или готовый шаблон.</li><li>Укажите обхват запястья; количество бусин рассчитывается ориентировочно.</li><li>Добавляйте камни. Их можно переставлять кнопками «Выше» и «Ниже» или удалять.</li><li>Проверьте макет и итоговую сумму перед заказом.</li><li>При оформлении откроется Telegram с подготовленным текстом — отправьте его вручную.</li></ul></details>
+      <div class="vb-bra__mode">
+        <button class="vb-bra__mode-btn active" data-bra-mode="custom" type="button">Собрать с нуля</button>
+        <button class="vb-bra__mode-btn" data-bra-mode="template" type="button">Выбрать шаблон</button>
+      </div>
+      <div class="vb-bra__templates hidden" data-bra-templates></div>
+      <div class="vb-bra__field">
+        <label class="vb-bra__label" for="bra-wrist">Обхват запястья (см)</label>
+        <input class="vb-bra__input" id="bra-wrist" type="number" min="12" max="25" step="0.5" value="16" data-bra-wrist>
+        <span class="vb-bra__hint">Рекомендуемый размер изделия — обхват запястья плюс около 1 см.</span>
+      </div>
+      <h3 class="vb-bra__section-title">Выберите камни</h3>
+      <div class="vb-bra__stones-grid" data-bra-stones></div>
+      <h3 class="vb-bra__section-title">Состав браслета</h3>
+      <div class="vb-bra__selected" data-bra-selected></div>
+      <div class="vb-bra__viz" data-bra-viz></div>
+      <div class="vb-bra__price" data-bra-price></div>
+      <button class="vb-bra__order-btn" data-bra-order type="button">Оформить заказ</button>
+    </div>
+    <div class="vb-bra__panel hidden" data-bra-panel="catalog" role="tabpanel">
+      <div class="vb-bra__filters" data-bra-filters><button class="vb-bra__filter active" data-bra-filter="all" type="button">Все</button><button class="vb-bra__filter" data-bra-filter="Драгоценный" type="button">Драгоценные</button><button class="vb-bra__filter" data-bra-filter="Полудрагоценный" type="button">Полудрагоценные</button><button class="vb-bra__filter" data-bra-filter="Поделочный" type="button">Поделочные</button></div>
+      <div class="vb-bra__catalog" data-bra-catalog></div>
+    </div>
+    
+    <!-- МОДАЛКА ОФОРМЛЕНИЯ ЗАКАЗА -->
+    <div class="vb-bra__overlay hidden" data-bra-overlay role="dialog" aria-modal="true" aria-labelledby="bra-order-title">
+      <div class="vb-bra__overlay-backdrop" data-bra-overlay-close></div>
+      <div class="vb-bra__overlay-panel">
+        <button class="vb-bra__overlay-close" aria-label="Закрыть" data-bra-overlay-close type="button">×</button>
+        <p class="vb-bra__overlay-title" id="bra-order-title">Оформление заказа</p>
+        <div class="vb-bra__order-summary" data-bra-order-summary></div>
+        <div class="vb-bra__order-field"><label class="vb-bra__order-label" for="bra-o-name">Имя</label><input class="vb-bra__order-input" id="bra-o-name" type="text" autocomplete="name" placeholder="Ваше имя" data-bra-o-name></div>
+        <div class="vb-bra__order-field"><label class="vb-bra__order-label" for="bra-o-phone">Телефон</label><input class="vb-bra__order-input" id="bra-o-phone" type="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" data-bra-o-phone></div>
+        <div class="vb-bra__order-field"><label class="vb-bra__order-label" for="bra-o-comment">Комментарий</label><input class="vb-bra__order-input" id="bra-o-comment" type="text" placeholder="Особые пожелания" data-bra-o-comment></div>
+        <button class="vb-bra__order-submit" type="button" data-bra-o-send>Продолжить в Telegram</button>
+        <p class="vb-bra__order-hint hidden" data-bra-o-hint role="status" aria-live="polite"></p>
+        <div class="vb-bra__order-actions"><button class="vb-bra__order-ghost" type="button" data-bra-o-copy>Скопировать заявку</button><button class="vb-bra__order-ghost" type="button" data-bra-overlay-close>Закрыть</button></div>
+      </div>
+    </div>
+    
+    <div class="vb-bra__article hidden" data-bra-article role="dialog" aria-modal="true" aria-labelledby="bra-article-title">
+      <div class="vb-bra__article-backdrop" data-bra-article-close></div>
+      <div class="vb-bra__article-panel">
+        <button class="vb-bra__article-close" aria-label="Закрыть" data-bra-article-close type="button">×</button>
+        <img class="vb-bra__article-img" src="" alt="" data-bra-article-img>
+        <h3 class="vb-bra__article-title" id="bra-article-title" data-bra-article-title></h3>
+        <div class="vb-bra__article-text" data-bra-article-text></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- МОЙ ПОДХОД -->
+<section class="vb-meth" id="methodology" aria-labelledby="meth-title">
+  <div class="vb-meth__inner">
+    <div class="vb-meth__grid">
+      <div class="vb-meth__col-left">
+        <h2 class="vb-meth__title" id="meth-title">Объясняю сложное простым языком — без запугивания и лишних терминов</h2>
+        <div class="vb-meth__texts">
+          <p class="vb-meth__lead">Я не навязываю готовых сценариев и не говорю загадками. В работе использую Бацзы, Дизайн Человека, Таро-нумерологию, Психоматрицу, Формулу души, Джйотиш и ХВД.</p>
+          <p class="vb-meth__note">Я рассматриваю запрос с нескольких сторон и помогаю увидеть возможные точки роста. Интерпретации не являются гарантией событий или заменой профессиональной помощи.</p>
+        </div>
+        <div class="vb-meth-card">
+          <h3 class="vb-meth-card__title">В зависимости от выбранной услуги я могу подготовить:</h3>
+          <ul class="vb-meth-card__list">
+            <li class="vb-meth-card__item"><span aria-hidden="true">▦</span><span class="vb-meth-card__text">Персональные ориентиры и периоды для планирования;</span></li>
+            <li class="vb-meth-card__item"><span aria-hidden="true">◇</span><span class="vb-meth-card__text">Рекомендации по организации повседневной нагрузки;</span></li>
+            <li class="vb-meth-card__item"><span aria-hidden="true">⌁</span><span class="vb-meth-card__text">Идеи для подходящих занятий и способов восстановления ресурса.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="vb-meth__col-right">
+        <figure class="vb-meth-card-media">
+          <img alt="Атмосфера Stone &amp; Soul" class="vb-meth-card-media__img" src="images/atmosphere.webp" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ПРОЦЕСС -->
+<section class="vb-prcs" id="process-details" aria-labelledby="prcs-title">
+  <div class="vb-prcs__inner">
+    <div class="vb-prcs__head">
+      <h2 class="vb-prcs__title" id="prcs-title">Как проходит работа над запросом</h2>
+      <p class="vb-prcs__intro">До начала работы я объясняю этапы и согласую формат, чтобы вам было понятно, чего ожидать.</p>
+    </div>
+    <div class="vb-prcs__grid">
+      <article class="vb-prcs-card"><div class="vb-prcs-card__head"><span class="vb-prcs-card__label">Этап 01</span></div><p class="vb-prcs-card__text">Вы описываете запрос. Если для услуги нужны дата, время и город рождения, я сообщу об этом заранее.</p></article>
+      <article class="vb-prcs-card"><div class="vb-prcs-card__head"><span class="vb-prcs-card__label">Этап 02</span></div><p class="vb-prcs-card__text">Я подбираю инструменты и готовлю материалы с учётом вашего вопроса.</p></article>
+      <article class="vb-prcs-card"><div class="vb-prcs-card__head"><span class="vb-prcs-card__label">Этап 03</span></div><p class="vb-prcs-card__text">Провожу онлайн-консультацию или отправляю письменный разбор — как мы договорились.</p></article>
+      <article class="vb-prcs-card"><div class="vb-prcs-card__head"><span class="vb-prcs-card__label">Этап 04</span></div><p class="vb-prcs-card__text">После разбора я остаюсь на связи в чате в течение 7 дней для вопросов по консультации.</p></article>
+    </div>
+    <div class="vb-prcs__stats">
+      <div class="vb-prcs-stat"><span class="vb-prcs-stat__value">100%</span><span class="vb-prcs-stat__label">бережное обращение с личными данными</span></div>
+      <div class="vb-prcs-stat"><span class="vb-prcs-stat__value">24 часа</span><span class="vb-prcs-stat__label">срок подготовки экспресс-разбора</span></div>
+      <div class="vb-prcs-stat"><span class="vb-prcs-stat__value">7 дней</span><span class="vb-prcs-stat__label">ответы на вопросы в чате</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- КЕЙСЫ -->
+<section class="vb-case" id="cases" aria-labelledby="case-title">
+  <div class="vb-case__inner">
+    <div class="vb-case__head">
+      <h2 class="vb-case__title" id="case-title">Примеры разборов</h2>
+      <p class="vb-case__intro">Ниже приведены примеры формулировок запросов и возможных тем консультации. Любые результаты индивидуальны и не гарантируются.</p>
+    </div>
+    <div class="vb-case__grid">
+      <article class="vb-case-card"><span class="vb-case-card__num">01</span><h3 class="vb-case-card__title">Смена профессии</h3><p class="vb-case-card__text">Запрос о сильных сторонах, интересах и возможных вариантах перехода. На консультации можно наметить вопросы для дальнейшего планирования.</p></article>
+      <article class="vb-case-card"><span class="vb-case-card__num">02</span><h3 class="vb-case-card__title">Напряжение в отношениях</h3><p class="vb-case-card__text">Запрос о различиях в ожиданиях и способах общения. Разбор помогает структурировать темы для разговора.</p></article>
+      <article class="vb-case-card"><span class="vb-case-card__num">03</span><h3 class="vb-case-card__title">Усталость и перегрузка</h3><p class="vb-case-card__text">Можно обсудить привычный режим и факторы нагрузки. При длительном ухудшении самочувствия важно обратиться к врачу.</p></article>
+      <article class="vb-case-card"><span class="vb-case-card__num">04</span><h3 class="vb-case-card__title">Выбор направления обучения</h3><p class="vb-case-card__text">Разговор о личных интересах и критериях выбора. Решение остаётся за человеком и его семьёй.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section class="vb-q8v" id="reviews" aria-labelledby="rvw-title">
+  <div class="vb-q8v__inner">
+    <div class="vb-q8v__head">
+      <h2 class="vb-q8v__title" id="rvw-title">Отзывы клиентов</h2>
+      <p class="vb-q8v__intro">Я публикую отзывы после проверки и с согласия автора. Не добавляю вымышленные истории.</p>
+    </div>
+    <div class="vb-q8v__grid" id="reviews-grid"></div>
+    <p class="vb-q8v__empty hidden" id="reviews-empty">Отзывов пока нет. Если вы уже были на консультации, можно поделиться впечатлением.</p>
+    <div class="vb-q8v__form-card">
+      <div class="vb-q8v__form-intro">
+        <h3 class="vb-q8v__form-title">Оставить отзыв</h3>
+        <p class="vb-q8v__form-sub">После заполнения откроется Telegram с подготовленным сообщением. Отправьте его вручную; затем я проверю отзыв и при согласии размещу его на странице.</p>
+      </div>
+      <form class="vb-q8v__form" id="rvw-form" novalidate>
+        <div class="vb-q8v__group"><label class="vb-q8v__label" for="rvw-name">Ваше имя</label><input class="vb-q8v__input" id="rvw-name" type="text" placeholder="Как вас подписать"></div>
+        <div class="vb-q8v__group"><label class="vb-q8v__label" for="rvw-rating">Оценка</label><select class="vb-q8v__select" id="rvw-rating"><option value="5">★★★★★ — всё понравилось</option><option value="4">★★★★☆ — почти всё</option><option value="3">★★★☆☆ — есть замечания</option><option value="2">★★☆☆☆ — скорее нет</option><option value="1">★☆☆☆☆ — не подошло</option></select></div>
+        <div class="vb-q8v__group"><label class="vb-q8v__label" for="rvw-text">Текст отзыва</label><textarea class="vb-q8v__textarea" id="rvw-text" placeholder="Что вам было полезно?"></textarea></div>
+        <button class="t-submit" type="submit">Отправить отзыв</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="vb-cta" id="cta-order" aria-labelledby="cta-title">
+  <div class="vb-cta__inner">
+    <div class="vb-cta__grid">
+      <div class="vb-cta__col-left">
+        <h2 class="vb-cta__title" id="cta-title">Запишитесь на консультацию или экспресс-разбор</h2>
+        <p class="vb-cta__text">Опишите вопрос или выберите услугу. Если сомневаетесь, с чего начать, расскажите о ситуации — я помогу подобрать формат и заранее сообщу условия.</p>
+        <a class="vb-cta__btn" data-product="Консультация или экспресс-разбор" href="#popup:contact">Записаться на разбор</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- АДМИНКА (СКРЫТА) -->
+<section class="vb-k7f hidden" id="moderation" aria-labelledby="k7f-title">
+  <div class="vb-k7f__inner">
+    <h2 class="vb-k7f__title" id="k7f-title">Панель администратора</h2>
+    <p class="vb-k7f__intro">Здесь можно управлять каталогом камней, шаблонами браслетов, услугами, заявками и отзывами. Данные сохраняются в браузере этого устройства.</p>
+    
+    <div class="vb-k7f__panel" data-k7f-panel>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;flex-wrap:wrap;gap:1rem">
+        <nav class="vb-k7f__tabs" role="tablist" aria-label="Разделы панели">
+          <button class="vb-k7f__tab" role="tab" aria-selected="true" data-k7f-tab="stones" type="button">Камни</button>
+          <button class="vb-k7f__tab" role="tab" aria-selected="false" data-k7f-tab="templates" type="button">Шаблоны</button>
+          <button class="vb-k7f__tab" role="tab" aria-selected="false" data-k7f-tab="services" type="button">Услуги</button>
+          <button class="vb-k7f__tab" role="tab" aria-selected="false" data-k7f-tab="orders" type="button">Заявки</button>
+          <button class="vb-k7f__tab" role="tab" aria-selected="false" data-k7f-tab="reviews" type="button">Отзывы</button>
+        </nav>
+        <button class="vb-k7f__btn" style="background:#2e7d32" onclick="exportFullHTML()">⬇ Скачать HTML</button>
+      </div>
+      <p class="vb-k7f__saved" data-k7f-saved role="status" aria-live="polite"></p>
+
+      <!-- КАМНИ -->
+      <div class="vb-k7f__tabpane" data-k7f-pane="stones" role="tabpanel">
+        <div class="vb-k7f__block"><h3 class="vb-k7f__block-title">Добавить камень</h3>
+          <form class="vb-k7f__form" data-k7f-add-form novalidate>
+            <div class="vb-k7f__grid-form">
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Название</label><input class="vb-k7f__input" type="text" placeholder="Например, Родонит" data-k7f-f="name"></div>
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Тип камня</label><select class="vb-k7f__select" data-k7f-f="category"><option>Полудрагоценный</option><option>Драгоценный</option><option>Поделочный</option></select></div>
+              <div class="vb-k7f__field">
+                <label class="vb-k7f__label">Цвет</label>
+                <input class="vb-k7f__color" type="color" value="#a66c39" data-k7f-f="color" id="stone-color-input">
+                <!-- Палитра цветов -->
+                <div class="color-swatches">
+                  <div class="swatch" data-color="#9966cc" style="background:#9966cc" title="Аметист"></div>
+                  <div class="swatch" data-color="#ffb6c1" style="background:#ffb6c1" title="Розовый кварц"></div>
+                  <div class="swatch" data-color="#40e0d0" style="background:#40e0d0" title="Бирюза"></div>
+                  <div class="swatch" data-color="#222222" style="background:#222222" title="Оникс"></div>
+                  <div class="swatch" data-color="#f4c430" style="background:#f4c430" title="Цитрин"></div>
+                  <div class="swatch" data-color="#00a86b" style="background:#00a86b" title="Нефрит"></div>
+                  <div class="swatch" data-color="#c41e3a" style="background:#c41e3a" title="Гранат"></div>
+                </div>
+              </div>
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Цена, ₽</label><input class="vb-k7f__input" type="number" min="0" value="100" data-k7f-f="price"></div>
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Остаток</label><input class="vb-k7f__input" type="number" min="0" value="10" data-k7f-f="stock"></div>
+              <div class="vb-k7f__field vb-k7f__span-full"><label class="vb-k7f__label">Ссылка на фото</label><input class="vb-k7f__input" type="text" placeholder="images/stones/name.jpg" data-k7f-f="imageUrl"></div>
+            </div>
+            <button class="vb-k7f__btn" type="submit">Добавить камень</button>
+          </form>
+        </div>
+        <div class="vb-k7f__block"><h3 class="vb-k7f__block-title">Каталог</h3><div data-k7f-stones></div></div>
+      </div>
+
+      <!-- ШАБЛОНЫ -->
+      <div class="vb-k7f__tabpane hidden" data-k7f-pane="templates" role="tabpanel">
+        <div class="vb-k7f__block">
+          <h3 class="vb-k7f__block-title">Добавить шаблон</h3>
+          <form class="vb-k7f__form" id="tmpl-form" novalidate>
+            <div class="vb-k7f__grid-form">
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Название</label><input class="vb-k7f__input" type="text" id="tmpl-name" placeholder="Например, Гармония"></div>
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Описание</label><input class="vb-k7f__input" type="text" id="tmpl-desc" placeholder="Короткое описание"></div>
+              <div class="vb-k7f__field vb-k7f__span-full"><label class="vb-k7f__label">Камни (через запятую)</label><input class="vb-k7f__input" type="text" id="tmpl-stones" placeholder="Аметист, Розовый кварц, Бирюза"></div>
+            </div>
+            <button class="vb-k7f__btn" type="submit">Сохранить шаблон</button>
+          </form>
+        </div>
+        <div class="vb-k7f__block"><h3 class="vb-k7f__block-title">Список шаблонов</h3><div id="tmpl-list"></div></div>
+      </div>
+
+      <!-- УСЛУГИ -->
+      <div class="vb-k7f__tabpane hidden" data-k7f-pane="services" role="tabpanel">
+        <div class="vb-k7f__block"><h3 class="vb-k7f__block-title">Добавить услугу</h3>
+          <form class="vb-k7f__form" id="svc-form" novalidate>
+            <div class="vb-k7f__grid-form">
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Категория</label><select class="vb-k7f__select" id="svc-cat"><option value="taro">Таро</option><option value="diagnostics">Диагностика</option><option value="numerology">Нумерология</option><option value="astrology">Астрология</option></select></div>
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Название</label><input class="vb-k7f__input" type="text" id="svc-name" placeholder="Название услуги"></div>
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Цена</label><input class="vb-k7f__input" type="text" id="svc-price" placeholder="от 444 ₽"></div>
+              <div class="vb-k7f__field vb-k7f__span-full"><label class="vb-k7f__label">Описание</label><input class="vb-k7f__input" type="text" id="svc-desc" placeholder="Короткое описание"></div>
+            </div>
+            <button class="vb-k7f__btn" type="submit">Сохранить услугу</button>
+          </form>
+        </div>
+        <div class="vb-k7f__block"><h3 class="vb-k7f__block-title">Список услуг</h3><div id="svc-list"></div></div>
+      </div>
+
+      <!-- ЗАЯВКИ -->
+      <div class="vb-k7f__tabpane hidden" data-k7f-pane="orders" role="tabpanel">
+        <div class="vb-k7f__block"><h3 class="vb-k7f__block-title">Заявки на браслеты</h3><div data-k7f-orders></div></div>
+      </div>
+
+      <!-- ОТЗЫВЫ -->
+      <div class="vb-k7f__tabpane hidden" data-k7f-pane="reviews" role="tabpanel">
+        <div class="vb-k7f__block">
+          <h3 class="vb-k7f__block-title">Добавить отзыв вручную</h3>
+          <form class="vb-k7f__form" id="rev-add-form" novalidate>
+            <div class="vb-k7f__grid-form">
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Имя</label><input class="vb-k7f__input" type="text" id="rev-add-name"></div>
+              <div class="vb-k7f__field"><label class="vb-k7f__label">Оценка</label><select class="vb-k7f__select" id="rev-add-rating"><option value="5">5 ★</option><option value="4">4 ★</option><option value="3">3 ★</option><option value="2">2 ★</option><option value="1">1 ★</option></select></div>
+              <div class="vb-k7f__field vb-k7f__span-full"><label class="vb-k7f__label">Текст</label><textarea class="vb-k7f__textarea" id="rev-add-text" rows="3"></textarea></div>
+            </div>
+            <button class="vb-k7f__btn" type="submit">Опубликовать</button>
+          </form>
+        </div>
+        <div class="vb-k7f__block"><h3 class="vb-k7f__block-title">Опубликованные отзывы</h3><div data-k7f-reviews></div></div>
+      </div>
+      <button class="vb-k7f__exit" type="button" data-k7f-exit>Скрыть панель</button>
+    </div>
+  </div>
+</section>
+
+<!-- ПОДВАЛ -->
+<footer class="vb-ftr" id="footer" aria-label="Подвал сайта">
+  <div class="vb-ftr__inner">
+    <div class="vb-ftr__grid">
+      <div><a class="vb-ftr__logo" href="#hero"><span class="vb-ftr__logo-mark">S</span><span class="vb-ftr__logo-name">Stone &amp; Soul</span></a><p class="vb-ftr__tagline">Самопознание и консультации</p></div>
+      <div>
+        <h4 class="vb-ftr__title">Контакты</h4>
+        <ul class="vb-ftr__list">
+          <li><a class="vb-ftr__link" href="tel:+79150969445">+7 (915) 096-94-45</a></li>
+          <li><a class="vb-ftr__link" href="mailto:lapule4kas@gmail.com">lapule4kas@gmail.com</a></li>
+          <li><a class="vb-ftr__link" href="https://max.ru/u/f9LHodD0cOLuIhQXI_oUy-p11kFGNRTh3tHfloIimFnzv6cN11f1HpUnDLw" target="_blank">MAX</a></li>
+          <li><a class="vb-ftr__link" href="https://t.me/lapule4kass" target="_blank">Telegram</a></li>
+          <li><a class="vb-ftr__link" href="https://wa.me/qr/ZY6RS3IM7RAFO1" target="_blank">WhatsApp</a></li>
+          <li><a class="vb-ftr__link" href="https://instagram.com/lapule4kas" target="_blank">Instagram</a></li>
+          <li><a class="vb-ftr__link" href="https://www.tiktok.com/@lapule4kas" target="_blank">TikTok</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="vb-ftr__title">Разделы</h4>
+        <ul class="vb-ftr__list">
+          <li><a href="#situations">С чем работаю</a></li><li><a href="#services-catalog">Услуги и цены</a></li><li><a href="#methodology">Мой подход</a></li><li><a href="#bracelets">Браслеты</a></li><li><a href="#reviews">Отзывы</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="vb-ftr__bottom">
+      <div>© 2026 Stone &amp; Soul. Все права защищены.</div>
+      <div class="vb-ftr__legal">
+        <a href="/privacy">Политика обработки персональных данных</a>
+        <!-- Кнопка админа -->
+        <span id="admin-toggle" style="margin-left: 15px;" title="Панель администратора">⚙️ Админ</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- МОДАЛКА ЗАПИСИ -->
+<div class="vb-mdl hidden" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" data-modal>
+  <div class="vb-mdl__backdrop" data-modal-close></div>
+  <div class="vb-mdl__panel">
+    <button class="vb-mdl__close" aria-label="Закрыть" data-modal-close type="button">×</button>
+    <div data-step="1">
+      <p class="vb-mdl__title" id="contact-modal-title">Записаться на разбор</p>
+      <p class="vb-mdl__sub">Укажите имя и услугу. Затем выберите удобный способ связи. Сообщение в мессенджере нужно отправить вручную.</p>
+      <form class="vb-mdl__form" id="booking-form" novalidate>
+        <div class="vb-mdl__field"><label class="vb-mdl__label" for="bk-name">Как вас зовут</label><input class="vb-mdl__input" id="bk-name" name="name" placeholder="Ваше имя" type="text"></div>
+        <div class="vb-mdl__field"><label class="vb-mdl__label" for="bk-service">Услуга</label>
+          <select class="vb-mdl__select" id="bk-service" name="service">
+            <option value="">Выберите услугу</option>
+            <!-- Список будет сгенерирован JS -->
+          </select>
+        </div>
+        <div class="vb-mdl__field"><label class="vb-mdl__label" for="bk-phone">Телефон <span class="vb-mdl__label-note">— необязательно</span></label><input class="vb-mdl__input" id="bk-phone" name="phone" placeholder="+7 (900) 000-00-00" type="tel"></div>
+        <button class="vb-mdl__submit" type="submit">Выбрать способ связи</button>
+      </form>
+    </div>
+    <div class="hidden" data-step="2">
+      <p class="vb-mdl__title">Выберите удобный способ связи</p>
+      <p class="vb-mdl__sub">Откроется чат или профиль с готовым сообщением. Нажмите «Отправить» в мессенджере.</p>
+      <div class="vb-mdl__summary" data-booking-summary></div>
+      <div class="vb-mdl__channels">
+        <button class="vb-mdl__channel" data-channel="telegram" type="button">Telegram</button>
+        <button class="vb-mdl__channel" data-channel="max" type="button">MAX</button>
+        <button class="vb-mdl__channel" data-channel="whatsapp" type="button">WhatsApp</button>
+        <button class="vb-mdl__channel" data-channel="instagram" type="button">Instagram</button>
+        <button class="vb-mdl__channel" data-channel="call" type="button">Позвонить: +7 (915) 096-94-45</button>
+      </div>
+      <div class="vb-mdl__alt" style="margin-top:1rem;display:flex;gap:.5rem;">
+        <button class="vb-mdl__ghost" data-booking-copy type="button">Скопировать</button>
+        <button class="vb-mdl__ghost" data-booking-back type="button">← Назад</button>
+      </div>
+      <p class="vb-mdl__hint" data-booking-hint role="status"></p>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     БАЗА ДАННЫХ
+     ============================================================ -->
+<script id="app-data">
+let DB_SERVICES = [
+  { id: '1', cat: 'taro', name: 'Расклад Таро на ситуацию', desc: 'Экспресс-разбор одного вопроса и возможных вариантов решений.', price: 'от 444 ₽' },
+  { id: '2', cat: 'taro', name: 'Таро-прогноз на месяц', desc: 'Разбор возможных тенденций в делах и отношениях.', price: 'от 1 444 ₽' },
+  { id: '3', cat: 'diagnostics', name: 'Восковая отливка (диагностика)', desc: 'Формат диагностики и обсуждение вашего запроса.', price: '444 ₽' },
+  { id: '4', cat: 'diagnostics', name: 'Восковая отливка (очищение)', desc: 'Индивидуальный формат работы, детали согласуем до записи.', price: '1 444 ₽' },
+  { id: '5', cat: 'numerology', name: 'Нумерологический портрет личности', desc: 'Разбор личных особенностей и ресурсов в рамках выбранного запроса.', price: 'от 444 ₽' },
+  { id: '6', cat: 'numerology', name: 'Расчёт совместимости пары', desc: 'Обсуждение особенностей взаимодействия и точек согласия.', price: 'от 1 444 ₽' },
+  { id: '7', cat: 'numerology', name: 'Разбор жизненного предназначения', desc: 'Обсуждение возможных направлений самореализации.', price: 'от 1 444 ₽' },
+  { id: '8', cat: 'astrology', name: 'Астрологический прогноз на год', desc: 'Обзор периодов и тем для планирования; прогноз не является гарантией событий.', price: 'от 3 444 ₽' },
+  { id: '9', cat: 'astrology', name: 'Натальная карта с разбором', desc: 'Индивидуальный разбор по данным рождения и вашему запросу.', price: 'от 4 444 ₽' },
+  { id: '10', cat: 'astrology', name: 'Комплексная консультация по самопознанию', desc: 'Подбираю инструменты под индивидуальный запрос.', price: 'от 3 444 ₽' }
+];
+
+let DB_STONES = [
+  { id: 's1', name: 'Аметист', category: 'Полудрагоценный', color: '#9966cc', price: 120, stock: 15, properties: 'Успокаивает, усиливает интуицию', image: 'images/stones/amethyst.jpg' },
+  { id: 's2', name: 'Розовый кварц', category: 'Полудрагоценный', color: '#ffb6c1', price: 90, stock: 20, properties: 'Любовь, гармония', image: 'images/stones/rosequartz.jpg' }
+];
+
+let DB_TEMPLATES = [
+  { id: 't1', name: 'Гармония', desc: 'Светлое сочетание камней.', stones: ['Аметист', 'Розовый кварц'] }
+];
+
+let DB_REVIEWS = [];
+</script>
+
+<script>
+// Словарь категорий
+const CATS = { taro: 'Таро-консультации', diagnostics: 'Диагностика и очищение', numerology: 'Нумерология и совместимость', astrology: 'Астрология и глубокая работа' };
+
+/* ============================================================
+   КОНСТРУКТОР БРАСЛЕТОВ
+   ============================================================ */
+(function(){
+  var section=document.getElementById('bracelets');if(!section)return;
+  var KEY='ssoul_bra_data_v1';
+  var BRA = { stones: DB_STONES, templates: DB_TEMPLATES, settings: {hardwarePricePerCm:15,workBasePrice:300,workPerStone:20}, orders: [] };
+  
+  var state={tab:'constructor',mode:'custom',wristSize:16,selectedStones:[],activeTemplate:null,filterCategory:'all',currentOrderText:''};
+  function $(s){return section.querySelector(s)}
+  function byId(id){return BRA.stones.find(function(s){return s.id===id||s.name===id})}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(BRA))}catch(e){}}
+  function switchTab(n){state.tab=n;section.querySelectorAll('[data-bra-tab]').forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.braTab===n))});section.querySelectorAll('[data-bra-panel]').forEach(function(p){p.classList.toggle('hidden',p.dataset.braPanel!==n)});renderAll()}
+  
+  function renderTemplates(){
+    var w=$('[data-bra-templates]');if(!w)return;w.textContent='';
+    BRA.templates.forEach(function(t){
+      var el=document.createElement('button');
+      el.type='button';el.className='vb-bra__tmpl'+(state.activeTemplate===t.id?' active':'');
+      el.dataset.braTmpl=t.id;
+      var n=document.createElement('div');n.className='vb-bra__tmpl-name';n.textContent=t.name;
+      var d=document.createElement('div');d.className='vb-bra__tmpl-desc';d.textContent=t.desc||t.description||'';
+      el.append(n,d);w.appendChild(el)
+    })
+  }
+  
+  
+  function renderSelected(){var w=$('[data-bra-selected]');if(!w)return;w.textContent='';if(!state.selectedStones.length){w.textContent='Пока ничего не выбрано.';return}state.selectedStones.forEach(function(id,i){var s=byId(id);if(!s)return;var row=document.createElement('div');row.className='vb-bra__sel-item';row.innerHTML='<div class="vb-bra__sel-info"><span class="vb-bra__sel-bead" style="background:'+s.color+'"></span><span>'+(i+1)+'. '+s.name+'</span></div><div class="vb-bra__sel-actions"><button class="vb-bra__sel-btn" data-bra-up="'+i+'">↑</button><button class="vb-bra__sel-btn" data-bra-del="'+i+'">×</button></div>';w.appendChild(row)})}
+  
+  function price(){var stones=state.selectedStones.reduce(function(sum,id){var s=byId(id);return sum+(s?Number(s.price)||0:0)},0);var hardware=state.wristSize*Number(BRA.settings.hardwarePricePerCm||0),work=Number(BRA.settings.workBasePrice||0)+state.selectedStones.length*Number(BRA.settings.workPerStone||0);return{stones:stones,hardware:hardware,work:work,total:stones+hardware+work}}
+  
+  function renderViz(){var w=$('[data-bra-viz]');if(!w)return;w.textContent='';var l=document.createElement('div');l.className='vb-bra__viz-label';l.textContent='Бусин: '+state.selectedStones.length;w.appendChild(l);var row=document.createElement('div');row.className='vb-bra__viz-row';state.selectedStones.forEach(function(id){var s=byId(id);if(s){var b=document.createElement('span');b.className='vb-bra__viz-bead';b.style.background=s.color;row.appendChild(b)}});w.appendChild(row)}
+  
+  function renderPrice(){var w=$('[data-bra-price]');if(!w)return;w.textContent='';var p=price();[['Камни',p.stones],['Фурнитура',p.hardware],['Работа',p.work],['Итого',p.total]].forEach(function(r,i){var d=document.createElement('div');d.className='vb-bra__price-row'+(i===3?' vb-bra__price-row--total':'');d.innerHTML='<span>'+r[0]+'</span><span>'+new Intl.NumberFormat('ru-RU').format(r[1])+' ₽</span>';w.appendChild(d)})}
+  
+  function renderCatalog(){var g=$('[data-bra-catalog]');if(!g)return;g.textContent='';BRA.stones.forEach(function(s){if(state.filterCategory!=='all'&&s.category!==state.filterCategory)return;var c=document.createElement('article');c.className='vb-bra__cat-card';c.innerHTML='<img class="vb-bra__cat-img" src="'+s.image+'"><h3 class="vb-bra__cat-name">'+s.name+'</h3>';g.appendChild(c)})}
+  
+  function renderAll(){renderTemplates();renderStones();renderSelected();renderViz();renderPrice();renderCatalog()}
+  
+  function openOrder(){if(!state.selectedStones.length){alert('Добавьте камни!');return}var w=$('[data-bra-order-summary]');w.innerHTML='<p>Обхват: '+state.wristSize+' см</p><p>Итого: '+price().total+' ₽</p>';$('[data-bra-overlay]').classList.remove('hidden')}
+  function closeOrder(){$('[data-bra-overlay]').classList.add('hidden')}
+
+    function renderStones(){
+    var g=$('[data-bra-stones]');if(!g)return;g.textContent='';
+    BRA.stones.forEach(function(s){
+      if(s.available===false)return;
+      var card=document.createElement('article');card.className='vb-bra__stone-card';
+      var img=document.createElement('img');img.className='vb-bra__stone-img';img.src=s.image||'';img.alt=s.name;img.loading='lazy';
+      
+      // Защита от битых ссылок (если картинки нет, покажет заглушку)
+      img.onerror = function() { this.src = 'https://via.placeholder.com/150/292524/dcbe94?text=Stone'; };
+      
+      var n=document.createElement('div');n.className='vb-bra__stone-name';n.textContent=s.name;
+      var p=document.createElement('div');p.className='vb-bra__stone-price';p.textContent=s.price+' ₽ / бусина';
+      var b=document.createElement('button');b.className='vb-bra__stone-btn';b.type='button';b.textContent='Добавить';b.dataset.braAdd=s.id;
+      card.append(img,n,p,b);g.appendChild(card)
+    })
+  }
+  
+  section.addEventListener('click',function(e){
+    var t=e.target.closest('button');if(!t)return;
+    if(t.dataset.braTab){switchTab(t.dataset.braTab);return}
+    if(t.dataset.braMode){state.mode=t.dataset.braMode;state.selectedStones=[];section.querySelectorAll('[data-bra-mode]').forEach(function(b){b.classList.toggle('active',b===t)});$('[data-bra-templates]').classList.toggle('hidden',state.mode!=='template');renderAll();return}
+    
+    if(t.dataset.braTmpl){
+      var temp=BRA.templates.find(function(x){return x.id===t.dataset.braTmpl});
+      if(temp){
+        state.activeTemplate=temp.id;
+        state.mode='template';
+        state.selectedStones=[];
+        var target=Math.max(1,Math.round(state.wristSize*10/8)), ids=temp.stones||[];
+        if(ids.length){
+          for(var i=0;i<target;i++){
+            var id=ids[i%ids.length], st=byId(id);
+            if(st&&state.selectedStones.filter(function(x){return x===st.id}).length<st.stock)state.selectedStones.push(st.id)
+          }
+        }
+        renderAll()
+      }
+      return
+    }
+    
+    if(t.dataset.braAdd){state.selectedStones.push(t.dataset.braAdd);renderAll();return}
+    if(t.hasAttribute('data-bra-del')){state.selectedStones.splice(Number(t.getAttribute('data-bra-del')),1);renderAll();return}
+    if(t.hasAttribute('data-bra-up')){var i=Number(t.getAttribute('data-bra-up'));if(i>0){var x=state.selectedStones[i];state.selectedStones[i]=state.selectedStones[i-1];state.selectedStones[i-1]=x;renderAll()}return}
+    if(t.dataset.braFilter){state.filterCategory=t.dataset.braFilter;section.querySelectorAll('[data-bra-filter]').forEach(function(b){b.classList.toggle('active',b===t)});renderCatalog();return}
+    if(t.hasAttribute('data-bra-order')){openOrder();return}
+    if(t.hasAttribute('data-bra-overlay-close')){closeOrder();return}
+  });
+  
+  var wrist=$('[data-bra-wrist]');if(wrist)wrist.addEventListener('change',function(){state.wristSize=parseFloat(wrist.value)||16;renderAll()});
+  renderAll();
+  
+  window.updateBracelets = renderAll;
+})();
+
+/* ============================================================
+   МОДАЛКА ЗАПИСИ
+   ============================================================ */
+(function(){
+  var modal=document.getElementById('contact-modal');if(!modal)return;
+  var step1=modal.querySelector('[data-step="1"]'),step2=modal.querySelector('[data-step="2"]');
+  var form=document.getElementById('booking-form'),summary=modal.querySelector('[data-booking-summary]'),hint=modal.querySelector('[data-booking-hint]');
+  var serviceSelect = document.getElementById('bk-service');
+  
+  // Функция для заполнения выпадающего списка услуг
+  function populateBookingSelect() {
+    if (!serviceSelect) return;
+    var currentVal = serviceSelect.value;
+    serviceSelect.innerHTML = '<option value="">Выберите услугу</option>';
+    
+    // Группируем по категориям
+    var grouped = {};
+    DB_SERVICES.forEach(function(s) {
+      if(!grouped[s.cat]) grouped[s.cat] = [];
+      grouped[s.cat].push(s);
+    });
+
+    for(var catId in grouped) {
+      var optgroup = document.createElement('optgroup');
+      optgroup.label = CATS[catId] || catId;
+      grouped[catId].forEach(function(s) {
+        var opt = document.createElement('option');
+        opt.value = s.name;
+        opt.textContent = s.name;
+        optgroup.appendChild(opt);
+      });
+      serviceSelect.appendChild(optgroup);
+    }
+    
+    // Добавляем "Другое"
+    var otherGroup = document.createElement('optgroup');
+    otherGroup.label = 'Другое';
+    ['Консультация или экспресс-разбор', 'Бесплатный вводный материал', 'Вопрос о браслетах'].forEach(function(name){
+      var opt = document.createElement('option');
+      opt.value = name;
+      opt.textContent = name;
+      otherGroup.appendChild(opt);
+    });
+    serviceSelect.appendChild(otherGroup);
+    
+    if(currentVal) serviceSelect.value = currentVal;
+  }
+  
+  // Инициализация селекта при загрузке
+  populateBookingSelect();
+  
+  // Сохраняем функцию глобально, чтобы админка могла её вызывать
+  window.updateBookingSelect = populateBookingSelect;
+
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href="#popup:contact"]');
+    if(a){e.preventDefault();modal.classList.remove('hidden');step1.classList.remove('hidden');step2.classList.add('hidden');if(a.dataset.product)serviceSelect.value=a.dataset.product;}
+  });
+  modal.querySelectorAll('[data-modal-close]').forEach(function(el){el.addEventListener('click',function(){modal.classList.add('hidden')})});
+  
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('bk-name').value, service=serviceSelect.value, phone=document.getElementById('bk-phone').value;
+    if(!name||!service){alert('Заполните имя и услугу');return}
+    summary.innerHTML='<p><b>Имя:</b> '+name+'</p><p><b>Услуга:</b> '+service+'</p>'+(phone?'<p><b>Телефон:</b> '+phone+'</p>':'');
+    step1.classList.add('hidden');step2.classList.remove('hidden');
+  });
+  
+  modal.querySelectorAll('[data-channel]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var ch=btn.dataset.channel, name=document.getElementById('bk-name').value, service=serviceSelect.value, phone=document.getElementById('bk-phone').value;
+      var msg='Заявка Stone & Soul\nИмя: '+name+'\nУслуга: '+service+(phone?'\nТелефон: '+phone:'');
+      if(ch==='telegram')window.open('https://t.me/lapule4kass?text='+encodeURIComponent(msg),'_blank');
+      if(ch==='whatsapp')window.open('https://wa.me/qr/ZY6RS3IM7RAFO1?text='+encodeURIComponent(msg),'_blank');
+      if(ch==='max')window.open('https://max.ru/u/f9LHodD0cOLuIhQXI_oUy-p11kFGNRTh3tHfloIimFnzv6cN11f1HpUnDLw','_blank');
+      if(ch==='instagram')window.open('https://instagram.com/lapule4kas','_blank');
+      if(ch==='call')window.location.href='tel:+79150969445';
+      if(ch==='max'||ch==='instagram'){navigator.clipboard.writeText(msg);hint.textContent='Текст скопирован.'}
+      else{hint.textContent='Открылся мессенджер.'}
+    });
+  });
+  modal.querySelector('[data-booking-copy]').addEventListener('click',function(){
+    var msg='Заявка Stone & Soul\nИмя: '+document.getElementById('bk-name').value+'\nУслуга: '+serviceSelect.value;
+    navigator.clipboard.writeText(msg);hint.textContent='Скопировано';
+  });
+  modal.querySelector('[data-booking-back]').addEventListener('click',function(){step2.classList.add('hidden');step1.classList.remove('hidden')});
+})();
+
+/* ============================================================
+   СЕКЦИЯ УСЛУГ
+   ============================================================ */
+(function(){
+  var section=document.getElementById('services-catalog');if(!section)return;
+  var grid=document.getElementById('services-grid'), tabs=section.querySelector('.vb-srvc__tabs');
+  
+  function render(filter){
+    grid.innerHTML='';
+    DB_SERVICES.filter(function(s){return filter==='all'||s.cat===filter}).forEach(function(s){
+      var a=document.createElement('a');a.className='vb-srvc-card';a.href='#popup:contact';a.dataset.product=s.name;
+      a.innerHTML='<div><span class="vb-srvc-card__cat">'+(CATS[s.cat]||'Услуга')+'</span><h3 class="vb-srvc-card__title">'+s.name+'</h3><p class="vb-srvc-card__text">'+s.desc+'</p></div><div class="vb-srvc-card__foot"><span class="vb-srvc-card__price">'+s.price+'</span><span>↗</span></div>';
+      grid.appendChild(a);
+    });
+  }
+  
+  tabs.addEventListener('click',function(e){
+    var t=e.target.closest('.vb-srvc__tab');if(!t)return;
+    tabs.querySelectorAll('.vb-srvc__tab').forEach(function(b){b.dataset.active='false'});
+    t.dataset.active='true';
+    render(t.dataset.filterTab);
+  });
+  render('all');
+  
+  // Глобальная функция для обновления услуг (вызывается из админки)
+  window.updateServices = function() {
+    render('all');
+    if (window.updateBookingSelect) window.updateBookingSelect();
+  };
+})();
+
+/* ============================================================
+   АДМИНКА
+   ============================================================ */
+(function(){
+  var section=document.getElementById('moderation');if(!section)return;
+  function $(s){return section.querySelector(s)}
+  
+  // Открытие админки по клику на кнопку в подвале
+  var adminToggle = document.getElementById('admin-toggle');
+  if(adminToggle) {
+    adminToggle.addEventListener('click', function(e) {
+      e.preventDefault();
+      section.classList.remove('hidden');
+      section.scrollIntoView({behavior: 'smooth'});
+      renderAdmin();
+    });
+  }
+  
+  // Скрытие админки
+  var exitBtn = $('[data-k7f-exit]');
+  if(exitBtn) {
+    exitBtn.addEventListener('click', function() {
+      section.classList.add('hidden');
+      window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+    });
+  }
+  
+  // Обработка кликов по палитре цветов
+  document.querySelectorAll('.swatch').forEach(function(sw) {
+    sw.addEventListener('click', function() {
+      var color = this.dataset.color;
+      document.getElementById('stone-color-input').value = color;
+    });
+  });
+  
+  section.addEventListener('click',function(e){
+    var t=e.target.closest('button');if(!t)return;
+    if(t.dataset.k7fTab){
+      section.querySelectorAll('[data-k7f-tab]').forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.k7fTab===t.dataset.k7fTab))});
+      section.querySelectorAll('[data-k7f-pane]').forEach(function(p){p.classList.toggle('hidden',p.dataset.k7fPane!==t.dataset.k7fTab)});
+    }
+  });
+  
+  function renderReviewsFrontend() {
+    var grid=document.getElementById('reviews-grid'),empty=document.getElementById('reviews-empty');
+    if(grid){
+      grid.innerHTML='';
+      if(!DB_REVIEWS.length){empty.classList.remove('hidden')}
+      else{
+        empty.classList.add('hidden');
+        DB_REVIEWS.forEach(function(r){
+          grid.innerHTML+='<div class="vb-q8v-card"><div class="vb-q8v-card__stars">'+'★'.repeat(r.rating)+'</div><p class="vb-q8v-card__text">'+r.text+'</p><div class="vb-q8v-card__foot"><span>'+r.name+'</span></div></div>'
+        })
+      }
+    }
+  }
+  window.renderReviewsFrontend = renderReviewsFrontend;
+
+  function renderAdmin(){
+    // Камни
+    var stonesWrap=$('[data-k7f-stones]');if(stonesWrap){stonesWrap.innerHTML='';DB_STONES.forEach(function(s,i){var d=document.createElement('div');d.style.cssText='display:flex;justify-content:space-between;padding:.5rem;border-bottom:1px solid #333';d.innerHTML='<span>'+s.name+' — '+s.price+' ₽</span><button class="vb-k7f__del" onclick="deleteStone('+i+')">Удалить</button>';stonesWrap.appendChild(d)})}
+    
+    // Шаблоны
+    var tmplWrap=$('#tmpl-list');if(tmplWrap){tmplWrap.innerHTML='';DB_TEMPLATES.forEach(function(t,i){var d=document.createElement('div');d.style.cssText='display:flex;justify-content:space-between;padding:.5rem;border-bottom:1px solid #333';d.innerHTML='<span>'+t.name+' ('+t.stones.join(', ')+')</span><button class="vb-k7f__del" onclick="deleteTmpl('+i+')">Удалить</button>';tmplWrap.appendChild(d)})}
+    
+    // Услуги
+    var svcWrap=$('#svc-list');if(svcWrap){svcWrap.innerHTML='';DB_SERVICES.forEach(function(s,i){var d=document.createElement('div');d.style.cssText='display:flex;justify-content:space-between;padding:.5rem;border-bottom:1px solid #333';d.innerHTML='<span>'+s.name+' — '+s.price+'</span><button class="vb-k7f__del" onclick="deleteSvc('+i+')">Удалить</button>';svcWrap.appendChild(d)})}
+    
+    // Отзывы
+    var revWrap=$('[data-k7f-reviews]');if(revWrap){revWrap.innerHTML='';DB_REVIEWS.forEach(function(r,i){var d=document.createElement('div');d.style.cssText='display:flex;justify-content:space-between;padding:.5rem;border-bottom:1px solid #333';d.innerHTML='<span>'+r.name+': '+r.text.slice(0,30)+'...</span><button class="vb-k7f__del" onclick="deleteRev('+i+')">Удалить</button>';revWrap.appendChild(d)})}
+    
+    renderReviewsFrontend();
+  }
+  
+  window.deleteStone=function(i){if(confirm('Удалить?')){DB_STONES.splice(i,1);if(window.updateBracelets)window.updateBracelets();renderAdmin()}};
+  window.deleteTmpl=function(i){if(confirm('Удалить?')){DB_TEMPLATES.splice(i,1);if(window.updateBracelets)window.updateBracelets();renderAdmin()}};
+  window.deleteSvc=function(i){if(confirm('Удалить?')){DB_SERVICES.splice(i,1);if(window.updateServices)window.updateServices('all');renderAdmin()}};
+  window.deleteRev=function(i){if(confirm('Удалить?')){DB_REVIEWS.splice(i,1);renderReviewsFrontend();renderAdmin()}};
+  
+  // ОБРАБОТЧИК ДОБАВЛЕНИЯ КАМНЯ
+  document.querySelector('[data-k7f-add-form]').addEventListener('submit', function(e) {
+    e.preventDefault();
+    var form = e.target;
+    var name = form.querySelector('[data-k7f-f="name"]').value;
+    var category = form.querySelector('[data-k7f-f="category"]').value;
+    var color = form.querySelector('[data-k7f-f="color"]').value;
+    var price = Number(form.querySelector('[data-k7f-f="price"]').value);
+    var stock = Number(form.querySelector('[data-k7f-f="stock"]').value);
+    var imageUrl = form.querySelector('[data-k7f-f="imageUrl"]').value;
+
+    if (!name || !price) return alert('Заполните название и цену');
+
+    DB_STONES.push({
+      id: 's_' + Date.now(),
+      name: name,
+      category: category,
+      color: color,
+      price: price,
+      stock: stock,
+      image: imageUrl || 'images/stones/default.jpg',
+      properties: 'Описание не добавлено'
+    });
+
+    if (window.updateBracelets) window.updateBracelets();
+    renderAdmin();
+    form.reset();
+    alert('Камень добавлен и появился на сайте!');
+  });
+  
+  // ОБРАБОТЧИК ДОБАВЛЕНИЯ УСЛУГИ
+  document.getElementById('svc-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('svc-name').value, price=document.getElementById('svc-price').value, desc=document.getElementById('svc-desc').value, cat=document.getElementById('svc-cat').value;
+    if(!name||!price)return alert('Заполните поля');
+    DB_SERVICES.push({id:Date.now().toString(),name:name,price:price,desc:desc,cat:cat});
+    
+    if (window.updateServices) window.updateServices('all');
+    renderAdmin();
+    e.target.reset();
+    alert('Услуга добавлена!');
+  });
+  
+  // ОБРАБОТЧИК ДОБАВЛЕНИЯ ШАБЛОНА
+  document.getElementById('tmpl-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('tmpl-name').value, desc=document.getElementById('tmpl-desc').value, stonesStr=document.getElementById('tmpl-stones').value;
+    if(!name || !stonesStr) return alert('Заполните название и камни');
+    var stones = stonesStr.split(',').map(function(s){return s.trim()}).filter(Boolean);
+    DB_TEMPLATES.push({id:Date.now().toString(),name:name,desc:desc,stones:stones});
+    
+    if (window.updateBracelets) window.updateBracelets();
+    renderAdmin();
+    e.target.reset();
+    alert('Шаблон добавлен!');
+  });
+  
+  // ОБРАБОТЧИК ДОБАВЛЕНИЯ ОТЗЫВА
+  document.getElementById('rev-add-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('rev-add-name').value,text=document.getElementById('rev-add-text').value,rating=document.getElementById('rev-add-rating').value;
+    if(!name||!text)return alert('Заполните поля');
+    DB_REVIEWS.unshift({name:name,text:text,rating:Number(rating)});
+    
+    renderReviewsFrontend();
+    renderAdmin();
+    e.target.reset();
+    alert('Отзыв добавлен!');
+  });
+  
+  window.exportFullHTML = function() {
+    // 1. Временно скрываем админку, чтобы она не сохранилась открытой в файле
+    var adminPanel = document.getElementById('moderation');
+    var wasVisible = !adminPanel.classList.contains('hidden');
+    if (wasVisible) {
+      adminPanel.classList.add('hidden');
+    }
+
+    // 2. Получаем HTML код
+    var html = document.documentElement.outerHTML;
+
+    // 3. Возвращаем админку как было (чтобы на текущем экране ничего не пропало)
+    if (wasVisible) {
+      adminPanel.classList.remove('hidden');
+    }
+
+    // 4. Принудительно закрываем прелоадер и модалки в скачиваемом файле
+    html = html.replace(/<div id="preloader" class="hidden">/, '<div id="preloader">');
+    html = html.replace(/<div class="vb-mdl" id="contact-modal"/, '<div class="vb-mdl hidden" id="contact-modal"');
+    html = html.replace(/<div class="vb-bra__overlay" data-bra-overlay/, '<div class="vb-bra__overlay hidden" data-bra-overlay');
+
+    // 5. Формируем новые данные
+    var data = 'let DB_SERVICES = ' + JSON.stringify(DB_SERVICES, null, 2) + ';\n' +
+               'let DB_STONES = ' + JSON.stringify(DB_STONES, null, 2) + ';\n' +
+               'let DB_TEMPLATES = ' + JSON.stringify(DB_TEMPLATES, null, 2) + ';\n' +
+               'let DB_REVIEWS = ' + JSON.stringify(DB_REVIEWS, null, 2) + ';';
+
+    html = html.replace(/(<script id="app-data">)[\s\S]*?(<\/script>)/, '$1\n' + data + '\n$2');
+
+    // 6. Скачиваем
+    var blob = new Blob([html], { type: 'text/html' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'index.html';
+    a.click();
+    alert('Файл скачан!');
+  };
+})();
+
+/* ============================================================
+   ЭФФЕКТЫ И АНИМАЦИЯ ТЕКСТА
+   ============================================================ */
+(function(){
+  setTimeout(function(){document.getElementById('preloader').classList.add('hidden')},1500);
+  window.addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-window.innerHeight;document.getElementById('scroll-progress').style.width=(h>0?(window.scrollY/h)*100:0)+'%'},{passive:true});
+  if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){
+    var dot=document.getElementById('cursorDot'),ring=document.getElementById('cursorRing'),mx=-100,my=-100,rx=-100,ry=-100;
+    document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY});
+    function loop(){rx+=(mx-rx)*0.15;ry+=(my-ry)*0.15;dot.style.transform='translate('+mx+'px,'+my+'px) translate(-50%,-50%)';ring.style.transform='translate('+rx+'px,'+ry+'px) translate(-50%,-50%)';requestAnimationFrame(loop)}
+    loop();
+    document.addEventListener('mouseover',function(e){if(e.target.closest('a, button, .vb-srvc-card, .vb-bra__stone-card'))document.body.classList.add('cursor-hover')});
+    document.addEventListener('mouseout',function(e){if(e.target.closest('a, button, .vb-srvc-card, .vb-bra__stone-card'))document.body.classList.remove('cursor-hover')});
+  } else {
+    document.querySelectorAll('.cursor-dot,.cursor-ring').forEach(function(el){el.style.display='none'});
+  }
+  
+  // Анимация текста
+  var heroTitle = document.getElementById('hero-title');
+  if (heroTitle && heroTitle.dataset.chars) {
+    var raw = heroTitle.dataset.chars;
+    heroTitle.innerHTML = '';
+    var idx = 0;
+    var temp = document.createElement('div');
+    temp.innerHTML = raw;
+    
+    function animateText(text, parent) {
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < text.length; i++) {
+        var ch = text[i];
+        if (ch === ' ') {
+          frag.appendChild(document.createTextNode(' '));
+        } else {
+          var s = document.createElement('span');
+          s.className = 'char';
+          s.textContent = ch;
+          s.style.animationDelay = (idx * 0.025) + 's';
+          frag.appendChild(s);
+          idx++;
+        }
+      }
+      parent.appendChild(frag);
+    }
+
+    function walkDOM(node, parent) {
+      node.childNodes.forEach(function(child) {
+        if (child.nodeType === 3) {
+          animateText(child.textContent, parent);
+        } else if (child.nodeType === 1) {
+          var clone = child.cloneNode(false);
+          parent.appendChild(clone);
+          walkDOM(child, clone);
+        }
+      });
+    }
+
+    walkDOM(temp, heroTitle);
+  }
+})();
+</script>
+</body>
+</html>
