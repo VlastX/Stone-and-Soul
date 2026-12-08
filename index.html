@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="format-detection" content="telephone=no">
 <title>Stone &amp; Soul — консультации по самопознанию от 444 ₽</title>
-<meta name="description" content="Индивидуальные разборы на основе астрологии, нумерологии и Таро. Помогаю найти ориентиры в вопросах карьеры и отношений. Бережно и конфиденциально, от 444 ₽.">
+<meta name="description" content="Индивидуальные разборы на основе астрологии, нумерологии и Таро. Помогаю найти ориентиры в вопросах карьеры и отношений.">
 <link rel="icon" href="images/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* =========================================================
-   ОРИГИНАЛЬНЫЕ СТИЛИ + ИСПРАВЛЕНИЯ
+   ОРИГИНАЛЬНЫЕ СТИЛИ + УЛУЧШЕНИЯ
    ========================================================= */
 :root{--font-sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;--font-display:"Cormorant Garamond",Georgia,serif;--stone-950:#0c0a09;--stone-900:#1c1917;--stone-800:#292524;--stone-400:#a8a29e;--stone-300:#d6d3d1;--stone-200:#e7e5e4;--stone-100:#f5f5f4;--brand-300:#dcbe94;--brand-400:#d0a16b;--brand-500:#bf8448;--brand-600:#a66c39;--brand-700:#85522e;--brand-900:#583623;--slate-900:#0f172a;--slate-800:#1e293b;--slate-500:#64748b;--radius-lg:1.25rem;--radius-md:.75rem;--shadow-card:0 12px 36px -8px rgba(0,0,0,.55);--shadow-glow:0 0 40px -8px rgba(208,161,107,.18);--container-page:1220px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:6rem}body{margin:0;-webkit-font-smoothing:antialiased;background:var(--stone-950);color:var(--stone-100);font-family:var(--font-sans);overflow-x:hidden}
@@ -135,69 +135,95 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .vb-cta-card__text{color:var(--stone-200)}
 .vb-cta-card__btn{display:inline-flex;padding:.75rem 1rem;border:1px solid var(--line);border-radius:.6rem;color:#fff;text-decoration:none}
 
-/* БРАСЛЕТЫ */
-.vb-bra__intro{color:var(--stone-300)}
-.vb-bra__help{margin:1rem 0;padding:1rem;border:1px solid rgba(208,161,107,.25);border-radius:.8rem;background:rgba(208,161,107,.05)}
-.vb-bra__help summary{cursor:pointer;color:var(--brand-300);font-weight:700}
-.vb-bra__help-list{line-height:1.8;color:var(--stone-300)}
-.vb-bra__mode{display:flex;gap:.6rem;margin:1rem 0}
-.vb-bra__mode-btn.active{border-color:var(--brand-400);color:var(--brand-300);background:rgba(208,161,107,.12)}
-.vb-bra__field{display:grid;gap:.45rem;margin:1rem 0}
-.vb-bra__label{font-weight:600}
-.vb-bra__input{max-width:14rem;padding:.7rem;border-radius:.6rem;border:1px solid var(--line);background:var(--stone-900);color:#fff}
-.vb-bra__hint{color:var(--stone-400);font-size:.85rem}
-.vb-bra__stones-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
-.vb-bra__stone-card{text-align:center;padding:1rem}
-.vb-bra__stone-img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:.7rem;background:var(--stone-800)}
-.vb-bra__stone-name{font-weight:700;margin-top:.6rem}
-.vb-bra__stone-price{color:var(--brand-300)}
-.vb-bra__stone-prop{min-height:3em;color:var(--stone-400);font-size:.8rem}
-.vb-bra__stone-btn,.vb-bra__order-btn{width:100%;padding:.75rem;border:0;border-radius:.6rem;background:var(--brand-600);color:white;font-weight:700;cursor:pointer}
-.vb-bra__stone-btn:disabled,.vb-bra__order-btn:disabled{opacity:.5;cursor:not-allowed}
-.vb-bra__section-title{font:500 1.5rem var(--font-display);margin:1.5rem 0 .8rem}
-.vb-bra__selected,.vb-bra__viz,.vb-bra__price{padding:1rem;border-radius:.9rem;background:var(--stone-900);border:1px solid var(--line);margin:1rem 0}
-.vb-bra__sel-item{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.6rem;border-bottom:1px solid var(--line)}
-.vb-bra__sel-info{display:flex;align-items:center;gap:.6rem}
-.vb-bra__sel-bead,.vb-bra__viz-bead,.vb-bra__tmpl-bead{display:inline-block;width:1.5rem;height:1.5rem;border-radius:50%;border:1px solid rgba(255,255,255,.3)}
-.vb-bra__sel-actions{display:flex;gap:.35rem}
-.vb-bra__sel-btn{min-width:2.3rem;min-height:2.3rem;border:1px solid var(--line);border-radius:.5rem;background:#292524;color:#fff;cursor:pointer}
-.vb-bra__viz-row,.vb-bra__tmpl-stones{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem}
-.vb-bra__viz-label{text-align:center;color:var(--stone-300);margin-bottom:.6rem}
-.vb-bra__price-row{display:flex;justify-content:space-between;padding:.5rem;border-bottom:1px solid var(--line)}
-.vb-bra__price-row--total{font-weight:700;color:var(--brand-300);border:0}
-.vb-bra__templates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin:1rem 0}
-.vb-bra__templates.hidden,.vb-bra__panel.hidden,.vb-bra__overlay.hidden,.vb-bra__article.hidden,.vb-k7f .hidden{display:none!important}
-.vb-bra__tmpl{padding:1rem;background:var(--stone-900);border:1px solid var(--line);border-radius:.8rem;cursor:pointer}
-.vb-bra__tmpl.active{border-color:var(--brand-400)}
-.vb-bra__tmpl-name{font-weight:700}
-.vb-bra__tmpl-desc,.vb-bra__tmpl-price{font-size:.85rem;color:var(--stone-300)}
-.vb-bra__catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
-.vb-bra__cat-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:.6rem}
-.vb-bra__cat-name{font:500 1.35rem var(--font-display)}
-.vb-bra__cat-props{color:var(--stone-300)}
-.vb-bra__cat-link{color:var(--brand-300);background:none;border:none;padding:0;cursor:pointer}
+/* =========================================================
+   БРАСЛЕТЫ (УЛУЧШЕННЫЙ ДИЗАЙН)
+   ========================================================= */
+.vb-bra{background:var(--stone-950)}
+.vb-bra__intro{color:var(--stone-300); max-width:48rem; line-height:1.7; margin-bottom:2rem;}
 
-/* --- МОДАЛКА ОФОРМЛЕНИЯ БРАСЛЕТА --- */
-.vb-bra__overlay,.vb-bra__article{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;padding:1rem}
-.vb-bra__overlay-backdrop,.vb-bra__article-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.8);backdrop-filter:blur(4px)}
-.vb-bra__overlay-panel,.vb-bra__article-panel{position:relative;max-width:34rem;width:100%;max-height:90vh;overflow:auto;padding:1.5rem;border-radius:1rem;background:var(--stone-900);color:var(--stone-100);border:1px solid var(--brand-600);box-shadow:0 30px 60px -15px rgba(0,0,0,.9);}
-.vb-bra__overlay-close,.vb-bra__article-close{position:absolute;right:1rem;top:.6rem;border:0;background:none;font-size:1.7rem;cursor:pointer;color:var(--stone-400);transition:color .2s;}
-.vb-bra__overlay-close:hover,.vb-bra__article-close:hover{color:#fff}
-.vb-bra__overlay-title{font:600 1.5rem var(--font-display);color:var(--brand-300);margin-bottom:1rem}
-.vb-bra__order-summary p{margin:.3rem 0;font-size:.95rem;color:var(--stone-200)}
-.vb-bra__order-field{display:grid;gap:.35rem;margin:.8rem 0}
+/* Переключатель режимов */
+.vb-bra__mode{display:flex;gap:1rem;margin:1.5rem 0; background:rgba(255,255,255,0.03); padding:0.4rem; border-radius:var(--radius-lg); width:fit-content;}
+.vb-bra__mode-btn{padding:.7rem 1.5rem; border:0; border-radius:.6rem; background:transparent; color:var(--stone-300); cursor:pointer; font-weight:600; transition:all .3s;}
+.vb-bra__mode-btn.active{background:var(--brand-600); color:#fff; box-shadow:0 4px 12px rgba(166,108,57,.3);}
+.vb-bra__mode-btn:hover:not(.active){color:#fff; background:rgba(255,255,255,0.05);}
+
+/* Заголовки секций */
+.vb-bra__section-title{font:600 1.6rem var(--font-display); color:var(--brand-300); margin:2rem 0 1rem; display:flex; align-items:center; gap:0.8rem;}
+.vb-bra__section-title::after{content:""; flex:1; height:1px; background:linear-gradient(90deg, rgba(208,161,107,0.3), transparent);}
+
+/* Карточки шаблонов */
+.vb-bra__templates{display:grid;grid-template-columns:repeat(auto-fill, minmax(240px, 1fr));gap:1.2rem;margin:1.5rem 0;}
+.vb-bra__tmpl{padding:1.5rem; background:linear-gradient(145deg, var(--stone-900), var(--stone-950)); border:1px solid rgba(255,255,255,.08); border-radius:var(--radius-lg); cursor:pointer; text-align:left; transition:all .3s; position:relative; overflow:hidden;}
+.vb-bra__tmpl:hover{border-color:var(--brand-500); transform:translateY(-4px); box-shadow:0 12px 30px -10px rgba(0,0,0,0.8);}
+.vb-bra__tmpl.active{border-color:var(--brand-400); background:linear-gradient(145deg, rgba(166,108,57,.15), rgba(28,25,23,.9)); box-shadow:0 0 0 2px var(--brand-600);}
+.vb-bra__tmpl-name{font:600 1.3rem var(--font-display); color:#fff; margin-bottom:.4rem;}
+.vb-bra__tmpl-desc{font-size:.85rem; color:var(--stone-400); line-height:1.5; margin-bottom:1.2rem;}
+.vb-bra__tmpl-stones{display:flex; gap:.4rem; flex-wrap:wrap;}
+.vb-bra__tmpl-bead{width:20px; height:20px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);}
+
+/* Карточки камней */
+.vb-bra__stones-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(160px, 1fr));gap:1.2rem;}
+.vb-bra__stone-card{background:var(--stone-900); border:1px solid rgba(255,255,255,.05); border-radius:var(--radius-lg); padding:1.2rem; text-align:center; transition:all .3s;}
+.vb-bra__stone-card:hover{border-color:rgba(208,161,107,.3); transform:translateY(-2px);}
+.vb-bra__stone-img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--radius-md);margin-bottom:.8rem;background:var(--stone-800); box-shadow:0 4px 12px rgba(0,0,0,0.3);}
+.vb-bra__stone-name{font-weight:700; color:#fff; font-size:1rem;}
+.vb-bra__stone-price{color:var(--brand-300); font-size:.85rem; margin:.3rem 0 .8rem;}
+.vb-bra__stone-btn{width:100%;padding:.6rem;border:0;border-radius:.5rem;background:rgba(255,255,255,0.05);color:#fff;font-weight:600;cursor:pointer; transition:background .2s;}
+.vb-bra__stone-btn:hover{background:var(--brand-600);}
+.vb-bra__stone-btn:disabled{opacity:.3; cursor:not-allowed;}
+
+/* Блок состава и цены */
+.vb-bra__selected,.vb-bra__viz,.vb-bra__price{padding:1.5rem;border-radius:var(--radius-lg);background:var(--stone-900);border:1px solid rgba(255,255,255,.05);margin:1.5rem 0;}
+.vb-bra__sel-item{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.05);}
+.vb-bra__sel-info{display:flex;align-items:center;gap:.8rem; font-size:1rem; color:var(--stone-200);}
+.vb-bra__sel-bead{display:inline-block;width:1.8rem;height:1.8rem;border-radius:50%;border:1px solid rgba(255,255,255,.3); box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);}
+.vb-bra__sel-actions{display:flex;gap:.4rem;}
+.vb-bra__sel-btn{min-width:2.3rem;min-height:2.3rem;border:1px solid rgba(255,255,255,.1);border-radius:.5rem;background:rgba(255,255,255,.03);color:#fff;cursor:pointer; transition:all .2s;}
+.vb-bra__sel-btn:hover{background:rgba(255,255,255,.1);}
+.vb-bra__viz-row{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem; margin-top:1rem;}
+.vb-bra__viz-bead{width:2rem;height:2rem;border-radius:50%;border:1px solid rgba(255,255,255,.2); box-shadow: inset 0 2px 4px rgba(0,0,0,0.6);}
+.vb-bra__price-row{display:flex;justify-content:space-between;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.05); color:var(--stone-300);}
+.vb-bra__price-row--total{font-weight:700;color:var(--brand-300);border:0; font-size:1.3rem; padding-top:1.2rem;}
+
+.vb-bra__order-btn{width:100%;padding:1.2rem;border:0;border-radius:var(--radius-md);background:linear-gradient(135deg, var(--brand-500), var(--brand-700));color:#fff;font-weight:700;font-size:1.1rem;cursor:pointer; transition:transform .2s, box-shadow .2s; text-transform:uppercase; letter-spacing:0.5px;}
+.vb-bra__order-btn:hover{transform:translateY(-2px); box-shadow:0 10px 25px -5px rgba(166,108,57,0.5);}
+
+/* Поле ввода размера запястья */
+.vb-bra__input {
+  max-width: 14rem;
+  padding: .7rem;
+  border-radius: .6rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: var(--stone-900) !important;
+  color: var(--stone-100) !important;
+  font-family: var(--font-sans);
+  -webkit-appearance: none;
+  -moz-appearance: textfield;
+  appearance: none;
+}
+.vb-bra__input:focus { outline: none; border-color: var(--brand-400); }
+.vb-bra__input::-webkit-outer-spin-button,
+.vb-bra__input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* Модалка заказа */
+.vb-bra__overlay{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;padding:1rem}
+.vb-bra__overlay.hidden{display:none!important}
+.vb-bra__overlay-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(4px)}
+.vb-bra__overlay-panel{position:relative;max-width:34rem;width:100%;max-height:90vh;overflow:auto;padding:2rem;border-radius:var(--radius-lg);background:var(--stone-900);color:var(--stone-100);border:1px solid var(--brand-600);box-shadow:0 30px 60px -15px rgba(0,0,0,.9);}
+.vb-bra__overlay-close{position:absolute;right:1.5rem;top:1.5rem;border:0;background:none;font-size:1.5rem;cursor:pointer;color:var(--stone-400);transition:color .2s;}
+.vb-bra__overlay-close:hover{color:#fff}
+.vb-bra__overlay-title{font:600 1.8rem var(--font-display);color:var(--brand-300);margin-bottom:1.5rem}
+.vb-bra__order-summary p{margin:.4rem 0;font-size:1rem;color:var(--stone-200)}
+.vb-bra__order-field{display:grid;gap:.4rem;margin:1rem 0}
 .vb-bra__order-label{font-weight:600;font-size:.9rem;color:var(--stone-300)}
-.vb-bra__order-input{width:100%;padding:.7rem;border:1px solid var(--stone-800);border-radius:.5rem;background:var(--stone-950);color:#fff;transition:border-color .2s;}
+.vb-bra__order-input{width:100%;padding:.8rem;border:1px solid var(--stone-800);border-radius:var(--radius-md);background:var(--stone-950);color:#fff;transition:border-color .2s;}
 .vb-bra__order-input:focus{outline:none;border-color:var(--brand-400)}
-.vb-bra__order-submit{width:100%;padding:.85rem;border:0;border-radius:.6rem;background:var(--brand-600);color:#fff;font-weight:700;cursor:pointer;margin-top:.5rem;transition:background .2s;}
+.vb-bra__order-submit{width:100%;padding:1rem;border:0;border-radius:var(--radius-md);background:var(--brand-600);color:#fff;font-weight:700;cursor:pointer;margin-top:.5rem;transition:background .2s;}
 .vb-bra__order-submit:hover{background:var(--brand-500)}
-.vb-bra__order-hint{color:var(--brand-300);font-size:.85rem;margin-top:.5rem}
-.vb-bra__order-actions{display:flex;gap:.5rem;margin-top:.7rem}
-.vb-bra__order-ghost{flex:1;padding:.65rem;border:1px solid var(--stone-800);border-radius:.5rem;background:transparent;color:#fff;cursor:pointer;transition:background .2s;}
+.vb-bra__order-hint{color:var(--brand-300);font-size:.85rem;margin-top:.8rem}
+.vb-bra__order-actions{display:flex;gap:.8rem;margin-top:1rem}
+.vb-bra__order-ghost{flex:1;padding:.8rem;border:1px solid var(--stone-800);border-radius:var(--radius-md);background:transparent;color:#fff;cursor:pointer;transition:background .2s;}
 .vb-bra__order-ghost:hover{background:rgba(255,255,255,.05)}
-.vb-bra__article-img{width:100%;max-height:16rem;object-fit:cover;border-radius:.6rem;margin-bottom:1rem}
-.vb-bra__article-title{font:600 1.5rem var(--font-display);color:var(--brand-300);margin-bottom:.5rem}
-.vb-bra__article-text{white-space:pre-line;line-height:1.6;color:var(--stone-300)}
 
 /* ОТЗЫВЫ */
 .vb-q8v{background:var(--stone-900)}
@@ -221,6 +247,30 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .vb-k7f__login,.vb-k7f__form{display:grid;gap:.8rem}
 .vb-k7f__field{display:grid;gap:.35rem}
 .vb-k7f__input,.vb-k7f__select,.vb-k7f__textarea{width:100%;padding:.7rem;border:1px solid var(--line);border-radius:.55rem;background:#100e0d;color:#fff}
+
+/* Стилизация поля загрузки файла в админке */
+.vb-k7f__file {
+    color: var(--stone-300);
+    width: 100%;
+    padding: 0.5rem;
+    background: var(--stone-900);
+    border: 1px solid var(--line);
+    border-radius: 0.55rem;
+}
+.vb-k7f__file::file-selector-button {
+    background: var(--brand-600);
+    color: #fff;
+    border: 0;
+    padding: .5rem 1rem;
+    border-radius: .4rem;
+    cursor: pointer;
+    margin-right: 1rem;
+    transition: background .2s;
+}
+.vb-k7f__file::file-selector-button:hover {
+    background: var(--brand-500);
+}
+
 .vb-k7f__color{min-height:2.5rem;width:100%;padding:.3rem;background:#100e0d;border:1px solid var(--line);border-radius:.55rem}
 .vb-k7f__tabs{display:flex;flex-wrap:wrap;gap:.5rem}
 .vb-k7f__tab,.vb-k7f__btn,.vb-k7f__exit{padding:.65rem .9rem;border:1px solid var(--line);border-radius:.55rem;background:var(--stone-800);color:#fff;cursor:pointer}
@@ -250,7 +300,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 /* ПОДВАЛ */
 .vb-ftr{background:var(--stone-950);color:rgba(255,255,255,.75)}
 .vb-ftr__inner{padding:3.5rem 1rem}
-.vb-ftr__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.vb-ftr__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+@media(max-width:1023px){.vb-ftr__grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.vb-ftr__grid{grid-template-columns:1fr}}
 .vb-ftr__logo,.vb-ftr__list a,.vb-ftr__legal a{color:inherit;text-decoration:none}
 .vb-ftr__logo{display:flex;gap:.6rem;align-items:center}
 .vb-ftr__logo-mark{display:grid;place-items:center;width:2.5rem;height:2.5rem;background:var(--brand-600);border-radius:.6rem}
@@ -265,34 +317,32 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 /* МОДАЛКА ЗАПИСИ */
 .vb-mdl{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:1rem}
 .vb-mdl.hidden{display:none!important}
-.vb-mdl__backdrop{position:absolute;inset:0;background:rgba(0,0,0,.75);backdrop-filter:blur(4px)}
-.vb-mdl__panel{position:relative;width:100%;max-width:30rem;max-height:90vh;overflow:auto;padding:1.5rem;border-radius:1rem;background:var(--stone-900);color:#fff;border:1px solid var(--brand-600)}
+.vb-mdl__backdrop{position:absolute;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(4px)}
+.vb-mdl__panel{position:relative;width:100%;max-width:30rem;max-height:90vh;overflow:auto;padding:1.5rem;border-radius:var(--radius-lg);background:var(--stone-900);color:#fff;border:1px solid var(--brand-600)}
 .vb-mdl__close{position:absolute;right:1rem;top:.6rem;border:0;background:none;font-size:1.7rem;cursor:pointer;color:#fff}
 .vb-mdl__title{font-weight:700;font-size:1.25rem;color:var(--brand-300);margin-bottom:.5rem}
 .vb-mdl__sub,.vb-mdl__legal{color:var(--stone-400);font-size:.88rem}
 .vb-mdl__form{display:grid;gap:.8rem;margin-top:.8rem}
 .vb-mdl__field{display:grid;gap:.3rem}
-.vb-mdl__input,.vb-mdl__select{padding:.7rem;border:1px solid var(--stone-800);border-radius:.55rem;background:var(--stone-950);color:#fff;width:100%}
-.vb-mdl__submit{padding:.8rem;border:0;border-radius:.55rem;background:var(--brand-600);color:white;font-weight:700;cursor:pointer;width:100%}
+.vb-mdl__input,.vb-mdl__select{padding:.7rem;border:1px solid var(--stone-800);border-radius:var(--radius-md);background:var(--stone-950);color:#fff;width:100%}
+.vb-mdl__submit{padding:.8rem;border:0;border-radius:var(--radius-md);background:var(--brand-600);color:white;font-weight:700;cursor:pointer;width:100%}
 .vb-mdl__channels{display:grid;gap:.5rem;margin-top:1rem}
-.vb-mdl__channel{padding:.8rem;border:1px solid var(--brand-600);border-radius:.55rem;background:var(--stone-800);color:#fff;text-align:center;cursor:pointer;transition:background .2s}
+.vb-mdl__channel{padding:.8rem;border:1px solid var(--brand-600);border-radius:var(--radius-md);background:var(--stone-800);color:#fff;text-align:center;cursor:pointer;transition:background .2s}
 .vb-mdl__channel:hover{background:var(--brand-700)}
-.vb-mdl__summary{padding:.8rem;background:rgba(0,0,0,.3);border-radius:.5rem;margin-bottom:1rem;font-size:.9rem}
-.vb-mdl__ghost{padding:.6rem;border:1px solid var(--stone-800);border-radius:.5rem;background:transparent;color:#fff;cursor:pointer}
+.vb-mdl__summary{padding:.8rem;background:rgba(0,0,0,.3);border-radius:var(--radius-md);margin-bottom:1rem;font-size:.9rem}
+.vb-mdl__ghost{padding:.6rem;border:1px solid var(--stone-800);border-radius:var(--radius-md);background:transparent;color:#fff;cursor:pointer}
 .vb-mdl__hint{color:var(--brand-300);font-size:.85rem;margin-top:.5rem}
 .hidden{display:none!important}
 
 /* Кнопка админа */
-#admin-toggle { opacity: 0.3; transition: opacity 0.3s; cursor: pointer; font-size: 1.1rem; }
-#admin-toggle:hover { opacity: 1; }
+#admin-toggle { opacity: 0.001; transition: opacity 0.3s; cursor: pointer; font-size: 1.1rem; }
+#admin-toggle:hover { opacity: 0.1; }
 
 /* Палитра цветов для камней */
 .color-swatches { display: flex; gap: 0.5rem; margin-top: 0.5rem; flex-wrap: wrap; }
 .swatch { width: 30px; height: 30px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; transition: transform 0.2s, border-color 0.2s; }
 .swatch:hover { transform: scale(1.1); border-color: #fff; }
 
-@media(max-width:900px){.vb-srvc__grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vb-bra__stones-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.vb-bra__templates{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.vb-hdr__actions .vb-hdr__phone{display:none}.vb-sitn,.vb-srvc,.vb-meth,.vb-prcs,.vb-case,.vb-cta,.vb-bra,.vb-q8v,.vb-k7f{padding:3.2rem 0}.vb-sitn__grid,.vb-case__grid,.vb-prcs__grid,.vb-q8v__grid,.vb-srvc__grid,.vb-bra__catalog{grid-template-columns:1fr}.vb-meth__grid,.vb-cta__grid{grid-template-columns:1fr}.vb-prcs__stats{grid-template-columns:1fr}.vb-bra__stones-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vb-k7f__grid-form{grid-template-columns:1fr}.vb-k7f__span-full{grid-column:auto}.vb-ftr__grid{grid-template-columns:1fr}.vb-ftr__bottom{padding-bottom:4rem;flex-direction:column;align-items:flex-start;}.vb-bra__mode{flex-direction:column}.vb-bra__sel-name{max-width:9rem}.vb-srvc__tabs{gap:.4rem}.vb-srvc__tab{font-size:.8rem;padding:.55rem .7rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 </style>
 </head>
@@ -396,34 +446,61 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
   <div class="vb-bra__inner">
     <div class="vb-bra__head">
       <h2 class="vb-bra__title" id="bra-title">Браслеты из натуральных камней</h2>
-      <p class="vb-bra__intro">Соберите браслет самостоятельно: выберите шаблон или добавьте камни по одному. Стоимость пересчитывается автоматически. На мобильном экране кнопки и карточки адаптированы для удобного нажатия.</p>
+      <p class="vb-bra__intro">Соберите браслет самостоятельно: выберите готовый шаблон или добавьте камни по одному. Стоимость пересчитывается автоматически.</p>
       <nav class="vb-bra__tabs" role="tablist" aria-label="Разделы браслетов">
         <button class="vb-bra__tab" data-bra-tab="constructor" role="tab" aria-selected="true" type="button">Конструктор</button>
         <button class="vb-bra__tab" data-bra-tab="catalog" role="tab" aria-selected="false" type="button">Каталог камней</button>
       </nav>
     </div>
+    
+    <!-- Панель Конструктора -->
     <div class="vb-bra__panel" data-bra-panel="constructor" role="tabpanel">
-      <details class="vb-bra__help"><summary>Как пользоваться конструктором</summary><ul class="vb-bra__help-list"><li>Выберите сборку с нуля или готовый шаблон.</li><li>Укажите обхват запястья; количество бусин рассчитывается ориентировочно.</li><li>Добавляйте камни. Их можно переставлять кнопками «Выше» и «Ниже» или удалять.</li><li>Проверьте макет и итоговую сумму перед заказом.</li><li>При оформлении откроется Telegram с подготовленным текстом — отправьте его вручную.</li></ul></details>
+      <details class="vb-bra__help" style="background:rgba(255,255,255,0.02); border-color:rgba(255,255,255,0.05);">
+        <summary>Как пользоваться конструктором</summary>
+        <ul class="vb-bra__help-list">
+          <li>Выберите сборку с нуля или готовый шаблон.</li>
+          <li>Укажите обхват запястья; количество бусин рассчитывается примерно (+/-), так как диаметр камней может варьироваться от 0.4 до 0.8 см.</li>
+          <li>Добавляйте камни. Их можно переставлять кнопками «Выше» и «Ниже» или удалять.</li>
+          <li>Проверьте макет и итоговую сумму перед заказом.</li>
+        </ul>
+      </details>
+      
+      <!-- Переключатель режимов -->
       <div class="vb-bra__mode">
         <button class="vb-bra__mode-btn active" data-bra-mode="custom" type="button">Собрать с нуля</button>
         <button class="vb-bra__mode-btn" data-bra-mode="template" type="button">Выбрать шаблон</button>
       </div>
+
+      <!-- Блок шаблонов (скрыт по умолчанию) -->
       <div class="vb-bra__templates hidden" data-bra-templates></div>
+
+      <!-- Блок обычных камней (показывается в режиме custom) -->
+      <div id="custom-stones-area">
+        <h3 class="vb-bra__section-title">Выберите камни</h3>
+        <div class="vb-bra__stones-grid" data-bra-stones></div>
+      </div>
+
       <div class="vb-bra__field">
         <label class="vb-bra__label" for="bra-wrist">Обхват запястья (см)</label>
         <input class="vb-bra__input" id="bra-wrist" type="number" min="12" max="25" step="0.5" value="16" data-bra-wrist>
-        <span class="vb-bra__hint">Рекомендуемый размер изделия — обхват запястья плюс около 1 см.</span>
+        <span class="vb-bra__hint">Рекомендуемый размер изделия — обхват запястья плюс около 1 см. Итоговое количество бусин зависит от их диаметра (обычно 0.6–0.8 см, редко 0.4 см).</span>
       </div>
-      <h3 class="vb-bra__section-title">Выберите камни</h3>
-      <div class="vb-bra__stones-grid" data-bra-stones></div>
+
       <h3 class="vb-bra__section-title">Состав браслета</h3>
       <div class="vb-bra__selected" data-bra-selected></div>
       <div class="vb-bra__viz" data-bra-viz></div>
       <div class="vb-bra__price" data-bra-price></div>
       <button class="vb-bra__order-btn" data-bra-order type="button">Оформить заказ</button>
     </div>
+
+    <!-- Панель Каталога -->
     <div class="vb-bra__panel hidden" data-bra-panel="catalog" role="tabpanel">
-      <div class="vb-bra__filters" data-bra-filters><button class="vb-bra__filter active" data-bra-filter="all" type="button">Все</button><button class="vb-bra__filter" data-bra-filter="Драгоценный" type="button">Драгоценные</button><button class="vb-bra__filter" data-bra-filter="Полудрагоценный" type="button">Полудрагоценные</button><button class="vb-bra__filter" data-bra-filter="Поделочный" type="button">Поделочные</button></div>
+      <div class="vb-bra__filters" data-bra-filters>
+        <button class="vb-bra__filter active" data-bra-filter="all" type="button">Все</button>
+        <button class="vb-bra__filter" data-bra-filter="Драгоценный" type="button">Драгоценные</button>
+        <button class="vb-bra__filter" data-bra-filter="Полудрагоценный" type="button">Полудрагоценные</button>
+        <button class="vb-bra__filter" data-bra-filter="Поделочный" type="button">Поделочные</button>
+      </div>
       <div class="vb-bra__catalog" data-bra-catalog></div>
     </div>
     
@@ -439,10 +516,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
         <div class="vb-bra__order-field"><label class="vb-bra__order-label" for="bra-o-comment">Комментарий</label><input class="vb-bra__order-input" id="bra-o-comment" type="text" placeholder="Особые пожелания" data-bra-o-comment></div>
         <button class="vb-bra__order-submit" type="button" data-bra-o-send>Продолжить в Telegram</button>
         <p class="vb-bra__order-hint hidden" data-bra-o-hint role="status" aria-live="polite"></p>
-        <div class="vb-bra__order-actions"><button class="vb-bra__order-ghost" type="button" data-bra-o-copy>Скопировать заявку</button><button class="vb-bra__order-ghost" type="button" data-bra-overlay-close>Закрыть</button></div>
+        <div class="vb-bra__order-actions"><button class="vb-bra__order-ghost" type="button" data-bra-o-copy>Скопировать</button><button class="vb-bra__order-ghost" type="button" data-bra-overlay-close>Закрыть</button></div>
       </div>
     </div>
     
+    <!-- МОДАЛКА СТАТЬИ О КАМНЕ -->
     <div class="vb-bra__article hidden" data-bra-article role="dialog" aria-modal="true" aria-labelledby="bra-article-title">
       <div class="vb-bra__article-backdrop" data-bra-article-close></div>
       <div class="vb-bra__article-panel">
@@ -488,7 +566,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
   <div class="vb-prcs__inner">
     <div class="vb-prcs__head">
       <h2 class="vb-prcs__title" id="prcs-title">Как проходит работа над запросом</h2>
-      <p class="vb-prcs__intro">До начала работы я объясняю этапы и согласую формат, чтобы вам было понятно, чего ожидать.</p>
+      <p class="vb-prcs__intro">До начала работы я объясняю этапы и согласуем формат, чтобы вам было понятно, чего ожидать.</p>
     </div>
     <div class="vb-prcs__grid">
       <article class="vb-prcs-card"><div class="vb-prcs-card__head"><span class="vb-prcs-card__label">Этап 01</span></div><p class="vb-prcs-card__text">Вы описываете запрос. Если для услуги нужны дата, время и город рождения, я сообщу об этом заранее.</p></article>
@@ -682,6 +760,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
         </ul>
       </div>
       <div>
+        <h4 class="vb-ftr__title">Информация</h4>
+        <ul class="vb-ftr__list">
+          <li><span style="color:var(--brand-300)">Мастер:</span> Стоянова Диана</li>
+          <li><span style="color:var(--brand-300)">Город:</span> Москва</li>
+          <li>Онлайн-консультации</li>
+          <li>Работа из дома</li>
+          <li style="font-size:0.85rem; color:var(--stone-400); margin-top:0.5rem; line-height:1.4;">Общение происходит исключительно в мессенджерах (Telegram, WhatsApp, MAX) вне сайта. Сайт создан для удобного ознакомления с услугами.</li>
+        </ul>
+      </div>
+      <div>
         <h4 class="vb-ftr__title">Разделы</h4>
         <ul class="vb-ftr__list">
           <li><a href="#situations">С чем работаю</a></li><li><a href="#services-catalog">Услуги и цены</a></li><li><a href="#methodology">Мой подход</a></li><li><a href="#bracelets">Браслеты</a></li><li><a href="#reviews">Отзывы</a></li>
@@ -691,7 +779,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
     <div class="vb-ftr__bottom">
       <div>© 2026 Stone &amp; Soul. Все права защищены.</div>
       <div class="vb-ftr__legal">
-        <a href="/privacy">Политика обработки персональных данных</a>
+        <a href="#" onclick="openPrivacy(); return false;" style="text-decoration: underline; text-underline-offset: 2px;">Политика обработки персональных данных</a>
         <!-- Кнопка админа -->
         <span id="admin-toggle" style="margin-left: 15px;" title="Панель администратора">⚙️ Админ</span>
       </div>
@@ -739,6 +827,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
   </div>
 </div>
 
+<!-- МОДАЛКА ПОЛИТИКИ КОНФИДЕНЦИАЛЬНОСТИ -->
+<div class="vb-mdl hidden" id="privacy-modal" role="dialog" aria-modal="true">
+  <div class="vb-mdl__backdrop" onclick="closePrivacy()"></div>
+  <div class="vb-mdl__panel" style="max-width: 40rem;">
+    <button class="vb-mdl__close" onclick="closePrivacy()" type="button">×</button>
+    <p class="vb-mdl__title">Политика обработки персональных данных</p>
+    <div style="color:var(--stone-300); font-size:0.9rem; line-height:1.7; margin-top:1rem;">
+      <p style="margin-bottom:0.8rem;"><strong>1. Общие положения</strong><br>Настоящая политика обработки персональных данных составлена в соответствии с требованиями Федерального закона от 27.07.2006. №152-ФЗ «О персональных данных» и определяет порядок обработки персональных данных и меры по обеспечению безопасности персональных данных, предпринимаемые Стояновой Дианой (далее — Оператор).</p>
+      <p style="margin-bottom:0.8rem;"><strong>2. Какие данные собираются</strong><br>Оператор обрабатывает следующие персональные данные, которые Пользователь добровольно оставляет на Сайте: имя, номер телефона, никнейм в мессенджерах.</p>
+      <p style="margin-bottom:0.8rem;"><strong>3. Цели обработки</strong><br>Данные используются исключительно для связи с Пользователем, уточнения деталей запроса и проведения консультации. Данные не передаются третьим лицам.</p>
+      <p style="margin-bottom:0.8rem;"><strong>4. Формат работы</strong><br>Сайт носит информационный характер. Вся непосредственная коммуникация и оплата происходят во внешних мессенджерах (Telegram, WhatsApp, MAX). Оператор работает удаленно из дома (г. Москва).</p>
+      <p><strong>5. Согласие</strong><br>Отправляя форму на Сайте, Пользователь дает согласие на обработку своих персональных данных в соответствии с настоящей Политикой.</p>
+    </div>
+  </div>
+</div>
+
 <!-- ============================================================
      БАЗА ДАННЫХ
      ============================================================ -->
@@ -772,6 +876,16 @@ let DB_REVIEWS = [];
 // Словарь категорий
 const CATS = { taro: 'Таро-консультации', diagnostics: 'Диагностика и очищение', numerology: 'Нумерология и совместимость', astrology: 'Астрология и глубокая работа' };
 
+// Функции для модалки Политики
+window.openPrivacy = function() {
+  document.getElementById('privacy-modal').classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+};
+window.closePrivacy = function() {
+  document.getElementById('privacy-modal').classList.add('hidden');
+  document.body.style.overflow = '';
+};
+
 /* ============================================================
    КОНСТРУКТОР БРАСЛЕТОВ
    ============================================================ */
@@ -790,40 +904,36 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
     var w=$('[data-bra-templates]');if(!w)return;w.textContent='';
     BRA.templates.forEach(function(t){
       var el=document.createElement('button');
-      el.type='button';el.className='vb-bra__tmpl'+(state.activeTemplate===t.id?' active':'');
+      el.type='button';
+      el.className='vb-bra__tmpl'+(state.activeTemplate===t.id?' active':'');
       el.dataset.braTmpl=t.id;
+      
       var n=document.createElement('div');n.className='vb-bra__tmpl-name';n.textContent=t.name;
       var d=document.createElement('div');d.className='vb-bra__tmpl-desc';d.textContent=t.desc||t.description||'';
-      el.append(n,d);w.appendChild(el)
+      
+      var beads=document.createElement('div');beads.className='vb-bra__tmpl-stones';
+      (t.stones||[]).forEach(function(id){
+        var s=byId(id);
+        if(s){
+          var b=document.createElement('span');
+          b.className='vb-bra__tmpl-bead';
+          b.style.background=s.color;
+          b.title=s.name;
+          beads.appendChild(b);
+        }
+      });
+      
+      el.append(n,d,beads);w.appendChild(el);
     })
   }
   
-  
-  function renderSelected(){var w=$('[data-bra-selected]');if(!w)return;w.textContent='';if(!state.selectedStones.length){w.textContent='Пока ничего не выбрано.';return}state.selectedStones.forEach(function(id,i){var s=byId(id);if(!s)return;var row=document.createElement('div');row.className='vb-bra__sel-item';row.innerHTML='<div class="vb-bra__sel-info"><span class="vb-bra__sel-bead" style="background:'+s.color+'"></span><span>'+(i+1)+'. '+s.name+'</span></div><div class="vb-bra__sel-actions"><button class="vb-bra__sel-btn" data-bra-up="'+i+'">↑</button><button class="vb-bra__sel-btn" data-bra-del="'+i+'">×</button></div>';w.appendChild(row)})}
-  
-  function price(){var stones=state.selectedStones.reduce(function(sum,id){var s=byId(id);return sum+(s?Number(s.price)||0:0)},0);var hardware=state.wristSize*Number(BRA.settings.hardwarePricePerCm||0),work=Number(BRA.settings.workBasePrice||0)+state.selectedStones.length*Number(BRA.settings.workPerStone||0);return{stones:stones,hardware:hardware,work:work,total:stones+hardware+work}}
-  
-  function renderViz(){var w=$('[data-bra-viz]');if(!w)return;w.textContent='';var l=document.createElement('div');l.className='vb-bra__viz-label';l.textContent='Бусин: '+state.selectedStones.length;w.appendChild(l);var row=document.createElement('div');row.className='vb-bra__viz-row';state.selectedStones.forEach(function(id){var s=byId(id);if(s){var b=document.createElement('span');b.className='vb-bra__viz-bead';b.style.background=s.color;row.appendChild(b)}});w.appendChild(row)}
-  
-  function renderPrice(){var w=$('[data-bra-price]');if(!w)return;w.textContent='';var p=price();[['Камни',p.stones],['Фурнитура',p.hardware],['Работа',p.work],['Итого',p.total]].forEach(function(r,i){var d=document.createElement('div');d.className='vb-bra__price-row'+(i===3?' vb-bra__price-row--total':'');d.innerHTML='<span>'+r[0]+'</span><span>'+new Intl.NumberFormat('ru-RU').format(r[1])+' ₽</span>';w.appendChild(d)})}
-  
-  function renderCatalog(){var g=$('[data-bra-catalog]');if(!g)return;g.textContent='';BRA.stones.forEach(function(s){if(state.filterCategory!=='all'&&s.category!==state.filterCategory)return;var c=document.createElement('article');c.className='vb-bra__cat-card';c.innerHTML='<img class="vb-bra__cat-img" src="'+s.image+'"><h3 class="vb-bra__cat-name">'+s.name+'</h3>';g.appendChild(c)})}
-  
-  function renderAll(){renderTemplates();renderStones();renderSelected();renderViz();renderPrice();renderCatalog()}
-  
-  function openOrder(){if(!state.selectedStones.length){alert('Добавьте камни!');return}var w=$('[data-bra-order-summary]');w.innerHTML='<p>Обхват: '+state.wristSize+' см</p><p>Итого: '+price().total+' ₽</p>';$('[data-bra-overlay]').classList.remove('hidden')}
-  function closeOrder(){$('[data-bra-overlay]').classList.add('hidden')}
-
-    function renderStones(){
+  function renderStones(){
     var g=$('[data-bra-stones]');if(!g)return;g.textContent='';
     BRA.stones.forEach(function(s){
       if(s.available===false)return;
       var card=document.createElement('article');card.className='vb-bra__stone-card';
       var img=document.createElement('img');img.className='vb-bra__stone-img';img.src=s.image||'';img.alt=s.name;img.loading='lazy';
-      
-      // Защита от битых ссылок (если картинки нет, покажет заглушку)
       img.onerror = function() { this.src = 'https://via.placeholder.com/150/292524/dcbe94?text=Stone'; };
-      
       var n=document.createElement('div');n.className='vb-bra__stone-name';n.textContent=s.name;
       var p=document.createElement('div');p.className='vb-bra__stone-price';p.textContent=s.price+' ₽ / бусина';
       var b=document.createElement('button');b.className='vb-bra__stone-btn';b.type='button';b.textContent='Добавить';b.dataset.braAdd=s.id;
@@ -831,10 +941,75 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
     })
   }
   
+  function renderSelected(){
+    var w=$('[data-bra-selected]');if(!w)return;w.textContent='';
+    if(!state.selectedStones.length){w.innerHTML='<p style="color:var(--stone-400);margin:0;">Пока ничего не выбрано.</p>';return}
+    state.selectedStones.forEach(function(id,i){
+      var s=byId(id);if(!s)return;
+      var row=document.createElement('div');row.className='vb-bra__sel-item';
+      row.innerHTML='<div class="vb-bra__sel-info"><span class="vb-bra__sel-bead" style="background:'+s.color+'"></span><span>'+(i+1)+'. '+s.name+'</span></div><div class="vb-bra__sel-actions"><button class="vb-bra__sel-btn" data-bra-up="'+i+'">↑</button><button class="vb-bra__sel-btn" data-bra-del="'+i+'">×</button></div>';
+      w.appendChild(row)
+    })
+  }
+  
+  function price(){var stones=state.selectedStones.reduce(function(sum,id){var s=byId(id);return sum+(s?Number(s.price)||0:0)},0);var hardware=state.wristSize*Number(BRA.settings.hardwarePricePerCm||0),work=Number(BRA.settings.workBasePrice||0)+state.selectedStones.length*Number(BRA.settings.workPerStone||0);return{stones:stones,hardware:hardware,work:work,total:stones+hardware+work}}
+  
+  function renderViz(){
+    var w=$('[data-bra-viz]');if(!w)return;w.textContent='';
+    var l=document.createElement('div');l.className='vb-bra__viz-label';l.textContent='Макет: '+state.selectedStones.length+' бусин (+/-)';w.appendChild(l);
+    var row=document.createElement('div');row.className='vb-bra__viz-row';
+    state.selectedStones.forEach(function(id){var s=byId(id);if(s){var b=document.createElement('span');b.className='vb-bra__viz-bead';b.style.background=s.color;row.appendChild(b)}});
+    w.appendChild(row)
+  }
+  
+  function renderPrice(){
+    var w=$('[data-bra-price]');if(!w)return;w.textContent='';
+    var p=price();
+    [['Камни',p.stones],['Фурнитура',p.hardware],['Работа',p.work],['Итого',p.total]].forEach(function(r,i){
+      var d=document.createElement('div');d.className='vb-bra__price-row'+(i===3?' vb-bra__price-row--total':'');
+      d.innerHTML='<span>'+r[0]+'</span><span>'+new Intl.NumberFormat('ru-RU').format(r[1])+' ₽</span>';w.appendChild(d)
+    })
+  }
+  
+  function renderCatalog(){
+    var g=$('[data-bra-catalog]');if(!g)return;g.textContent='';
+    BRA.stones.forEach(function(s){
+      if(state.filterCategory!=='all'&&s.category!==state.filterCategory)return;
+      var c=document.createElement('article');c.className='vb-bra__cat-card';
+      c.innerHTML='<img class="vb-bra__cat-img" src="'+s.image+'"><h3 class="vb-bra__cat-name">'+s.name+'</h3>';g.appendChild(c)
+    })
+  }
+  
+  function renderAll(){renderTemplates();renderStones();renderSelected();renderViz();renderPrice();renderCatalog()}
+  
+  function openOrder(){
+    if(!state.selectedStones.length){alert('Добавьте камни!');return}
+    var w=$('[data-bra-order-summary]');w.innerHTML='<p>Обхват: '+state.wristSize+' см</p><p>Итого: '+price().total+' ₽</p>';
+    $('[data-bra-overlay]').classList.remove('hidden')
+  }
+  function closeOrder(){$('[data-bra-overlay]').classList.add('hidden')}
+  
   section.addEventListener('click',function(e){
     var t=e.target.closest('button');if(!t)return;
+    
     if(t.dataset.braTab){switchTab(t.dataset.braTab);return}
-    if(t.dataset.braMode){state.mode=t.dataset.braMode;state.selectedStones=[];section.querySelectorAll('[data-bra-mode]').forEach(function(b){b.classList.toggle('active',b===t)});$('[data-bra-templates]').classList.toggle('hidden',state.mode!=='template');renderAll();return}
+    
+    if(t.dataset.braMode){
+      state.mode=t.dataset.braMode;
+      state.selectedStones=[];
+      state.activeTemplate=null;
+      
+      section.querySelectorAll('[data-bra-mode]').forEach(function(b){b.classList.toggle('active',b===t)});
+      
+      var isTemplate = state.mode === 'template';
+      $('[data-bra-templates]').classList.toggle('hidden', !isTemplate);
+      
+      var stonesArea = document.getElementById('custom-stones-area');
+      if(stonesArea) stonesArea.classList.toggle('hidden', isTemplate);
+      
+      renderAll();
+      return;
+    }
     
     if(t.dataset.braTmpl){
       var temp=BRA.templates.find(function(x){return x.id===t.dataset.braTmpl});
@@ -877,49 +1052,35 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
   var form=document.getElementById('booking-form'),summary=modal.querySelector('[data-booking-summary]'),hint=modal.querySelector('[data-booking-hint]');
   var serviceSelect = document.getElementById('bk-service');
   
-  // Функция для заполнения выпадающего списка услуг
   function populateBookingSelect() {
     if (!serviceSelect) return;
     var currentVal = serviceSelect.value;
     serviceSelect.innerHTML = '<option value="">Выберите услугу</option>';
-    
-    // Группируем по категориям
     var grouped = {};
     DB_SERVICES.forEach(function(s) {
       if(!grouped[s.cat]) grouped[s.cat] = [];
       grouped[s.cat].push(s);
     });
-
     for(var catId in grouped) {
       var optgroup = document.createElement('optgroup');
       optgroup.label = CATS[catId] || catId;
       grouped[catId].forEach(function(s) {
         var opt = document.createElement('option');
-        opt.value = s.name;
-        opt.textContent = s.name;
-        optgroup.appendChild(opt);
+        opt.value = s.name; opt.textContent = s.name; optgroup.appendChild(opt);
       });
       serviceSelect.appendChild(optgroup);
     }
-    
-    // Добавляем "Другое"
     var otherGroup = document.createElement('optgroup');
     otherGroup.label = 'Другое';
     ['Консультация или экспресс-разбор', 'Бесплатный вводный материал', 'Вопрос о браслетах'].forEach(function(name){
       var opt = document.createElement('option');
-      opt.value = name;
-      opt.textContent = name;
-      otherGroup.appendChild(opt);
+      opt.value = name; opt.textContent = name; otherGroup.appendChild(opt);
     });
     serviceSelect.appendChild(otherGroup);
-    
     if(currentVal) serviceSelect.value = currentVal;
   }
   
-  // Инициализация селекта при загрузке
   populateBookingSelect();
-  
-  // Сохраняем функцию глобально, чтобы админка могла её вызывать
   window.updateBookingSelect = populateBookingSelect;
 
   document.addEventListener('click',function(e){
@@ -980,11 +1141,25 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
   });
   render('all');
   
-  // Глобальная функция для обновления услуг (вызывается из админки)
   window.updateServices = function() {
     render('all');
     if (window.updateBookingSelect) window.updateBookingSelect();
   };
+})();
+
+/* ============================================================
+   БУРГЕР-МЕНЮ
+   ============================================================ */
+(function(){
+  var burger=document.querySelector('[data-burger-open]');
+  var menu=document.getElementById('hdr-burger');
+  if(burger && menu){
+    burger.addEventListener('click',function(){
+      var isOpen = menu.hasAttribute('hidden');
+      if(isOpen){menu.removeAttribute('hidden');burger.setAttribute('aria-expanded', 'true');}
+      else{menu.setAttribute('hidden', '');burger.setAttribute('aria-expanded', 'false');}
+    });
+  }
 })();
 
 /* ============================================================
@@ -994,7 +1169,6 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
   var section=document.getElementById('moderation');if(!section)return;
   function $(s){return section.querySelector(s)}
   
-  // Открытие админки по клику на кнопку в подвале
   var adminToggle = document.getElementById('admin-toggle');
   if(adminToggle) {
     adminToggle.addEventListener('click', function(e) {
@@ -1005,7 +1179,6 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
     });
   }
   
-  // Скрытие админки
   var exitBtn = $('[data-k7f-exit]');
   if(exitBtn) {
     exitBtn.addEventListener('click', function() {
@@ -1014,7 +1187,6 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
     });
   }
   
-  // Обработка кликов по палитре цветов
   document.querySelectorAll('.swatch').forEach(function(sw) {
     sw.addEventListener('click', function() {
       var color = this.dataset.color;
@@ -1046,18 +1218,10 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
   window.renderReviewsFrontend = renderReviewsFrontend;
 
   function renderAdmin(){
-    // Камни
     var stonesWrap=$('[data-k7f-stones]');if(stonesWrap){stonesWrap.innerHTML='';DB_STONES.forEach(function(s,i){var d=document.createElement('div');d.style.cssText='display:flex;justify-content:space-between;padding:.5rem;border-bottom:1px solid #333';d.innerHTML='<span>'+s.name+' — '+s.price+' ₽</span><button class="vb-k7f__del" onclick="deleteStone('+i+')">Удалить</button>';stonesWrap.appendChild(d)})}
-    
-    // Шаблоны
     var tmplWrap=$('#tmpl-list');if(tmplWrap){tmplWrap.innerHTML='';DB_TEMPLATES.forEach(function(t,i){var d=document.createElement('div');d.style.cssText='display:flex;justify-content:space-between;padding:.5rem;border-bottom:1px solid #333';d.innerHTML='<span>'+t.name+' ('+t.stones.join(', ')+')</span><button class="vb-k7f__del" onclick="deleteTmpl('+i+')">Удалить</button>';tmplWrap.appendChild(d)})}
-    
-    // Услуги
     var svcWrap=$('#svc-list');if(svcWrap){svcWrap.innerHTML='';DB_SERVICES.forEach(function(s,i){var d=document.createElement('div');d.style.cssText='display:flex;justify-content:space-between;padding:.5rem;border-bottom:1px solid #333';d.innerHTML='<span>'+s.name+' — '+s.price+'</span><button class="vb-k7f__del" onclick="deleteSvc('+i+')">Удалить</button>';svcWrap.appendChild(d)})}
-    
-    // Отзывы
     var revWrap=$('[data-k7f-reviews]');if(revWrap){revWrap.innerHTML='';DB_REVIEWS.forEach(function(r,i){var d=document.createElement('div');d.style.cssText='display:flex;justify-content:space-between;padding:.5rem;border-bottom:1px solid #333';d.innerHTML='<span>'+r.name+': '+r.text.slice(0,30)+'...</span><button class="vb-k7f__del" onclick="deleteRev('+i+')">Удалить</button>';revWrap.appendChild(d)})}
-    
     renderReviewsFrontend();
   }
   
@@ -1066,7 +1230,6 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
   window.deleteSvc=function(i){if(confirm('Удалить?')){DB_SERVICES.splice(i,1);if(window.updateServices)window.updateServices('all');renderAdmin()}};
   window.deleteRev=function(i){if(confirm('Удалить?')){DB_REVIEWS.splice(i,1);renderReviewsFrontend();renderAdmin()}};
   
-  // ОБРАБОТЧИК ДОБАВЛЕНИЯ КАМНЯ
   document.querySelector('[data-k7f-add-form]').addEventListener('submit', function(e) {
     e.preventDefault();
     var form = e.target;
@@ -1080,84 +1243,56 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
     if (!name || !price) return alert('Заполните название и цену');
 
     DB_STONES.push({
-      id: 's_' + Date.now(),
-      name: name,
-      category: category,
-      color: color,
-      price: price,
-      stock: stock,
-      image: imageUrl || 'images/stones/default.jpg',
-      properties: 'Описание не добавлено'
+      id: 's_' + Date.now(), name: name, category: category, color: color, price: price, stock: stock, image: imageUrl || 'images/stones/default.jpg', properties: 'Описание не добавлено'
     });
 
     if (window.updateBracelets) window.updateBracelets();
     renderAdmin();
     form.reset();
-    alert('Камень добавлен и появился на сайте!');
+    alert('Камень добавлен!');
   });
   
-  // ОБРАБОТЧИК ДОБАВЛЕНИЯ УСЛУГИ
   document.getElementById('svc-form').addEventListener('submit',function(e){
     e.preventDefault();
     var name=document.getElementById('svc-name').value, price=document.getElementById('svc-price').value, desc=document.getElementById('svc-desc').value, cat=document.getElementById('svc-cat').value;
     if(!name||!price)return alert('Заполните поля');
     DB_SERVICES.push({id:Date.now().toString(),name:name,price:price,desc:desc,cat:cat});
-    
     if (window.updateServices) window.updateServices('all');
-    renderAdmin();
-    e.target.reset();
-    alert('Услуга добавлена!');
+    renderAdmin(); e.target.reset(); alert('Услуга добавлена!');
   });
   
-  // ОБРАБОТЧИК ДОБАВЛЕНИЯ ШАБЛОНА
   document.getElementById('tmpl-form').addEventListener('submit',function(e){
     e.preventDefault();
     var name=document.getElementById('tmpl-name').value, desc=document.getElementById('tmpl-desc').value, stonesStr=document.getElementById('tmpl-stones').value;
     if(!name || !stonesStr) return alert('Заполните название и камни');
     var stones = stonesStr.split(',').map(function(s){return s.trim()}).filter(Boolean);
     DB_TEMPLATES.push({id:Date.now().toString(),name:name,desc:desc,stones:stones});
-    
     if (window.updateBracelets) window.updateBracelets();
-    renderAdmin();
-    e.target.reset();
-    alert('Шаблон добавлен!');
+    renderAdmin(); e.target.reset(); alert('Шаблон добавлен!');
   });
   
-  // ОБРАБОТЧИК ДОБАВЛЕНИЯ ОТЗЫВА
   document.getElementById('rev-add-form').addEventListener('submit',function(e){
     e.preventDefault();
     var name=document.getElementById('rev-add-name').value,text=document.getElementById('rev-add-text').value,rating=document.getElementById('rev-add-rating').value;
     if(!name||!text)return alert('Заполните поля');
     DB_REVIEWS.unshift({name:name,text:text,rating:Number(rating)});
-    
-    renderReviewsFrontend();
-    renderAdmin();
-    e.target.reset();
-    alert('Отзыв добавлен!');
+    renderReviewsFrontend(); renderAdmin(); e.target.reset(); alert('Отзыв добавлен!');
   });
   
   window.exportFullHTML = function() {
-    // 1. Временно скрываем админку, чтобы она не сохранилась открытой в файле
     var adminPanel = document.getElementById('moderation');
     var wasVisible = !adminPanel.classList.contains('hidden');
-    if (wasVisible) {
-      adminPanel.classList.add('hidden');
-    }
-
-    // 2. Получаем HTML код
+    if (wasVisible) adminPanel.classList.add('hidden');
+    
     var html = document.documentElement.outerHTML;
-
-    // 3. Возвращаем админку как было (чтобы на текущем экране ничего не пропало)
-    if (wasVisible) {
-      adminPanel.classList.remove('hidden');
-    }
-
-    // 4. Принудительно закрываем прелоадер и модалки в скачиваемом файле
+    
+    if (wasVisible) adminPanel.classList.remove('hidden');
+    
     html = html.replace(/<div id="preloader" class="hidden">/, '<div id="preloader">');
     html = html.replace(/<div class="vb-mdl" id="contact-modal"/, '<div class="vb-mdl hidden" id="contact-modal"');
+    html = html.replace(/<div class="vb-mdl" id="privacy-modal"/, '<div class="vb-mdl hidden" id="privacy-modal"');
     html = html.replace(/<div class="vb-bra__overlay" data-bra-overlay/, '<div class="vb-bra__overlay hidden" data-bra-overlay');
 
-    // 5. Формируем новые данные
     var data = 'let DB_SERVICES = ' + JSON.stringify(DB_SERVICES, null, 2) + ';\n' +
                'let DB_STONES = ' + JSON.stringify(DB_STONES, null, 2) + ';\n' +
                'let DB_TEMPLATES = ' + JSON.stringify(DB_TEMPLATES, null, 2) + ';\n' +
@@ -1165,7 +1300,6 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
 
     html = html.replace(/(<script id="app-data">)[\s\S]*?(<\/script>)/, '$1\n' + data + '\n$2');
 
-    // 6. Скачиваем
     var blob = new Blob([html], { type: 'text/html' });
     var a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
@@ -1192,7 +1326,6 @@ const CATS = { taro: 'Таро-консультации', diagnostics: 'Диаг
     document.querySelectorAll('.cursor-dot,.cursor-ring').forEach(function(el){el.style.display='none'});
   }
   
-  // Анимация текста
   var heroTitle = document.getElementById('hero-title');
   if (heroTitle && heroTitle.dataset.chars) {
     var raw = heroTitle.dataset.chars;
